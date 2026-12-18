@@ -234,7 +234,8 @@ cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('a
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https:\/\//.test(u)?u:'#';
-fetch('/news.json?d='+new Date().toISOString().slice(0,13),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(n=>{
+const NEWS='https://raw.githubusercontent.com/optimu55/mohamedabourafia-site/main/news.json?d='+new Date().toISOString().slice(0,13);
+fetch(NEWS,{cache:'no-cache'}).then(r=>r.ok?r:fetch('/news.json',{cache:'no-cache'})).catch(()=>fetch('/news.json',{cache:'no-cache'})).then(r=>r&&r.ok?r.json():null).then(n=>{
  if(!n||!Array.isArray(n.items)||!n.items.length)return;
  const up=Date.parse(n.updated); if(!up||Date.now()-up>4*864e5)return;
  const one=n.items.map(i=>`<a href="${esc(safe(i.url))}" target="_blank" rel="noopener"><b class="t-${esc(i.tag)}">${esc(i.tag)}</b>${esc(i.title)}<small>${esc(i.source)}</small></a>`).join('');
