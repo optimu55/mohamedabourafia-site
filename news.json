@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-18T08:00:00+03:00",
+  "bottom_line": "خوادم IIS المكشوفة على الإنترنت هي الهدف الأول اليوم: دودة تنشر ثغرة NemesIIS حول العالم. حدّثها وافحصها من آثار الاختراق.",
+  "items": [
+    {"tag": "حرج", "title": "دودة تنشر ثغرة NemesIIS في خوادم مايكروسوفت IIS، ومرتبطة باختراق نظام قديم لوزارة العدل الأمريكية", "source": "SecurityWeek", "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"},
+    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات برسائل واتساب وصفحات دخول مزيفة", "source": "Dark Reading", "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"},
+    {"tag": "مهم", "title": "تسريب بيانات صحية لدى Abbott قد يطال قرابة 14.5 مليون شخص، وبدأ بمكالمة احتيال هاتفية", "source": "SecurityWeek", "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"},
+    {"tag": "مهم", "title": "موجة هجمات على شركات تأمين أمريكية كبرى تسبب انقطاعات طويلة في الخدمات", "source": "SecurityWeek", "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"},
+    {"tag": "مهم", "title": "توكن GitHub مسروق يفتح خط بناء Redis ويكشف بيانات احتياطية لعملاء", "source": "SecurityWeek", "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"}
+  ]
+}
