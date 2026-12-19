@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-18T08:00:00+03:00",
-  "bottom_line": "خوادم IIS المكشوفة على الإنترنت هي الهدف الأول اليوم: دودة تنشر ثغرة NemesIIS حول العالم. حدّثها وافحصها من آثار الاختراق.",
+  "updated": "2026-12-19T08:00:35+03:00",
+  "bottom_line": "هجوم فدية عطّل محطات وقود أورلن في بولندا. حدّث اليوم أنظمة ServiceNow الذاتية وDrupal وMitel، وراجع صلاحيات المزوّدين ورموز GitHub.",
   "items": [
-    {"tag": "حرج", "title": "دودة تنشر ثغرة NemesIIS في خوادم مايكروسوفت IIS، ومرتبطة باختراق نظام قديم لوزارة العدل الأمريكية", "source": "SecurityWeek", "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"},
-    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات برسائل واتساب وصفحات دخول مزيفة", "source": "Dark Reading", "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"},
-    {"tag": "مهم", "title": "تسريب بيانات صحية لدى Abbott قد يطال قرابة 14.5 مليون شخص، وبدأ بمكالمة احتيال هاتفية", "source": "SecurityWeek", "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"},
-    {"tag": "مهم", "title": "موجة هجمات على شركات تأمين أمريكية كبرى تسبب انقطاعات طويلة في الخدمات", "source": "SecurityWeek", "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"},
-    {"tag": "مهم", "title": "توكن GitHub مسروق يفتح خط بناء Redis ويكشف بيانات احتياطية لعملاء", "source": "SecurityWeek", "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"}
+    {"tag": "حرج", "title": "هجوم فدية يعطّل الدفع في محطات وقود أورلن البولندية ويوقف تداول الغاز، وتاورون تحقق في تسريب بيانات", "source": "The Record", "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"},
+    {"tag": "حرج", "title": "ثغرة حرجة في منصة ServiceNow تُستغل فعلياً وتسمح بتشغيل أوامر دون تسجيل دخول", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"},
+    {"tag": "مهم", "title": "مقابلة عمل مزيفة قادت لاختراق 1Password ونشر شيفرة خبيثة على خوادمها 24 دقيقة", "source": "SecurityWeek", "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"},
+    {"tag": "مهم", "title": "المهاجمون يستغلون 8 ثغرات في أنظمة اتصالات Mitel لسرقة بيانات دخول الشبكات، والتحديث متاح", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"},
+    {"tag": "مهم", "title": "اختراقات عبر مزوّدين مشتركين تطال 22 علامة تجارية بريطانية على الأقل خلال 10 أيام قبل الأعياد", "source": "The Record", "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"},
+    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات بصفحات دخول مزيفة ورموز QR", "source": "Dark Reading", "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"}
   ]
 }
