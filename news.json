@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T08:00:35+03:00",
-  "bottom_line": "هجوم فدية عطّل محطات وقود أورلن في بولندا. حدّث اليوم أنظمة ServiceNow الذاتية وDrupal وMitel، وراجع صلاحيات المزوّدين ورموز GitHub.",
+  "updated": "2026-12-20T08:15:00+03:00",
+  "bottom_line": "عطلة نهاية أسبوع هادئة نسبياً، لكن ثغرة Exchange المحلية ما زالت بلا تحديث نهائي. فعّل الحماية المؤقتة، وحدّث خوادم IIS وDrupal وPingAM اليوم.",
   "items": [
-    {"tag": "حرج", "title": "هجوم فدية يعطّل الدفع في محطات وقود أورلن البولندية ويوقف تداول الغاز، وتاورون تحقق في تسريب بيانات", "source": "The Record", "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"},
-    {"tag": "حرج", "title": "ثغرة حرجة في منصة ServiceNow تُستغل فعلياً وتسمح بتشغيل أوامر دون تسجيل دخول", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"},
-    {"tag": "مهم", "title": "مقابلة عمل مزيفة قادت لاختراق 1Password ونشر شيفرة خبيثة على خوادمها 24 دقيقة", "source": "SecurityWeek", "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"},
-    {"tag": "مهم", "title": "المهاجمون يستغلون 8 ثغرات في أنظمة اتصالات Mitel لسرقة بيانات دخول الشبكات، والتحديث متاح", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"},
-    {"tag": "مهم", "title": "اختراقات عبر مزوّدين مشتركين تطال 22 علامة تجارية بريطانية على الأقل خلال 10 أيام قبل الأعياد", "source": "The Record", "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"},
+    {"tag": "حرج", "title": "ثغرة يوم صفر في خوادم Exchange المحلية تُستغل فعلياً ولا يوجد تحديث نهائي بعد، والحماية المؤقتة متاحة", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"},
+    {"tag": "حرج", "title": "مهاجمون بأداة مدعومة بالذكاء الاصطناعي اخترقوا نظام تنبيهات الطوارئ في وزارة العدل الأمريكية عبر ثغرة في خوادم IIS", "source": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"},
+    {"tag": "مهم", "title": "اليوم آخر مهلة أمريكية لإصلاح ثغرات مستغلة فعلياً في Drupal وPingAM؛ حدّث أنظمتك الآن", "source": "SecurityWeek", "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"},
+    {"tag": "مهم", "title": "أورلن البولندية تستعيد توزيع الوقود تدريجياً بعد هجوم فدية، وتاورون تواصل التحقيق في تسريب بيانات العملاء", "source": "The Record", "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"},
+    {"tag": "مهم", "title": "سرقات العملات المشفرة تبلغ رقماً قياسياً يقارب 10 مليارات دولار في 2026، ومعظمها يُنسب لكوريا الشمالية", "source": "The Record", "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"},
     {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات بصفحات دخول مزيفة ورموز QR", "source": "Dark Reading", "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"}
   ]
 }
