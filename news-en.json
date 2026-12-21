@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-21T08:20:00+03:00",
+ "bottom_line": "The on-premises Exchange flaw still has no final patch and a wave of attacks is hitting Australia. Apply the temporary mitigation, update Keycloak and Mitel today, and review single sign-on accounts.",
+ "items": [
+  {
+   "tag": "Critical",
+   "title": "An on-premises Exchange Server zero-day is still being exploited with no final patch; the temporary mitigation is essential",
+   "source": "Microsoft",
+   "url": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442"
+  },
+  {
+   "tag": "Important",
+   "title": "Australia's Home Affairs department investigates a cyberattack that took some online services down, amid a wave of attacks",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+  },
+  {
+   "tag": "Important",
+   "title": "Critical Keycloak flaw allows admin account takeover and is suspected to be exploited; a fix is available",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+  },
+  {
+   "tag": "Important",
+   "title": "Today is the US deadline to fix eight actively exploited flaws in Mitel phone systems",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "tag": "Important",
+   "title": "Breach at e-commerce platform Yotpo exposes customer data of major Australian retailers; watch for phishing",
+   "source": "SBS News",
+   "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+  },
+  {
+   "tag": "Gulf",
+   "title": "Suspected hack-for-hire group targets government and energy organisations in Saudi Arabia and the UAE with fake login pages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+  }
+ ]
+}

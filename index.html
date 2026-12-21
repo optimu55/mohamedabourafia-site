@@ -245,7 +245,7 @@ const draw=list=>{
  const out=list.filter(e=>ok(e.u)).reverse();
  const nx=list.find(e=>!ok(e.u));
  document.getElementById('list').innerHTML=out.map(e=>`<a class="card" role="listitem" href="${esc(e.u)}" target="_blank" rel="noopener" title="${esc(e.d)}"><span class="top"><span class="num mono">#${esc(e.n)}</span><span class="tag">${esc(e.k)}</span></span><h3>${esc(e.t)}</h3><span class="go" aria-hidden="true">←</span></a>`).join('');
- document.getElementById('next').innerHTML=nx?`<div class="next"><p class="lab">الحلقة الجاية · #${esc(nx.n)}</p><h3>${esc(nx.t)}</h3><p>${esc(nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">تابعني عشان ما تفوتك <span class="ar">↗</span></a></div>`:'';
+ document.getElementById('next').innerHTML=nx?`<div class="next"><p class="lab">قريبًا · الحلقة الجاية</p><h3>${esc(nx.t)}</h3><p>${esc(nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">تابعني عشان ما تفوتك <span class="ar">↗</span></a></div>`:'';
 };
 draw(eps);
 // Newest list comes from the repo, so a new episode only needs a push (no redeploy).

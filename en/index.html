@@ -143,6 +143,43 @@ a.card:hover,a.card:focus-visible{border-color:var(--amber);transform:translateY
 </style>
 
 
+<style>
+.news{padding-top:26px}
+.news[hidden]{display:none}
+.tk{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.tk .lb{flex:none;display:flex;align-items:center;gap:7px;padding:0 12px;background:var(--amber);color:#0D1526;font-weight:700;font-size:13px;white-space:nowrap}
+.tk .lb i{width:7px;height:7px;border-radius:50%;background:#C0392B;animation:p 1.3s ease-in-out infinite}
+.tk .vw{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.tk .tr{display:flex;width:max-content;animation:mv var(--d,60s) linear infinite}
+.tk:hover .tr,.tk:focus-within .tr,.tk.hold .tr{animation-play-state:paused}
+.tk .grp{display:flex;gap:30px;padding:11px 15px}
+.tk a{display:inline-flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.tk a:hover,.tk a:focus-visible{color:var(--amber);outline:none}
+.tk b{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor}
+.tk .t-Critical{color:#FF7A6B}.tk .t-Important{color:var(--amber)}.tk .t-Gulf{color:var(--cyan)}
+.tk small{color:var(--mute);font-size:12px}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tk .vw{overflow-x:auto;mask-image:none}.tk .tr{animation:none}.tk .grp+.grp{display:none}}
+.brief{margin-top:10px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.brief summary{list-style:none;cursor:pointer;padding:12px 15px;display:grid;gap:3px}
+.brief summary::-webkit-details-marker{display:none}
+.brief .h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brief .h strong{font-size:15px}
+.brief .h span{color:var(--amber);font-size:13px;white-space:nowrap}
+.brief[open] .h span .o{display:none}.brief:not([open]) .h span .c{display:none}
+.brief .bl{margin:0;color:var(--mute);font-size:14px;line-height:1.6}
+.brief ol{margin:0;padding:0 15px 6px 15px;list-style:none;display:grid;gap:10px}
+.brief li a{display:grid;gap:2px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.55}
+.brief li a:hover{color:var(--amber)}
+.brief li small{color:var(--mute);font-size:12px}
+.brief .ft{margin:0;padding:0 15px 12px;color:var(--mute);font-size:12px}
+</style>
+<section class="wrap news" id="news" aria-labelledby="nwh" hidden>
+<h2 id="nwh" class="sr">Cybersecurity news today</h2>
+<div class="tk" id="tk"><span class="lb"><i aria-hidden="true"></i>Cyber alert</span><div class="vw"><div class="tr" id="tr"></div></div></div>
+<details class="brief" id="brief"><summary><span class="h"><strong>Today’s brief</strong><span><span class="o">Read the brief ↓</span><span class="c">Hide ↑</span></span></span><p class="bl" id="bl"></p></summary><ol id="bitems"></ol><p class="ft" id="upd"></p></details>
+</section>
+
 <section class="wrap sec" aria-labelledby="ep">
 <h2 id="ep">Episode links</h2>
 <p class="sub">Everything I talk about in my videos, in one place. Videos are in Arabic.</p>
@@ -210,7 +247,7 @@ const draw=list=>{
  const out=list.filter(e=>ok(e.u)).reverse();
  const nx=list.find(e=>!ok(e.u));
  document.getElementById('list').innerHTML=out.map(e=>`<a class="card" role="listitem" href="${esc(e.u)}" target="_blank" rel="noopener" title="${esc(e.de||e.d)}"><span class="top"><span class="num mono">#${esc(e.n)}</span><span class="tag">${esc(e.ke||e.k)}</span></span><h3>${esc(e.te||e.t)}</h3><span class="go" aria-hidden="true">→</span></a>`).join('');
- document.getElementById('next').innerHTML=nx?`<div class="next"><p class="lab">Next episode · #${esc(nx.n)}</p><h3>${esc(nx.te||nx.t)}</h3><p>${esc(nx.de||nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">Follow so you don’t miss it <span class="ar">↗</span></a></div>`:'';
+ document.getElementById('next').innerHTML=nx?`<div class="next"><p class="lab">Coming soon · Next episode</p><h3>${esc(nx.te||nx.t)}</h3><p>${esc(nx.de||nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">Follow so you don’t miss it <span class="ar">↗</span></a></div>`:'';
 };
 draw(eps);
 // Newest list comes from the repo, so a new episode only needs a push (no redeploy).
@@ -220,6 +257,28 @@ const cp=document.getElementById('cp');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('abourafia.cyberai@gmail.com');cp.textContent='Copied ✓'}catch(_){cp.textContent='abourafia.cyberai@gmail.com'}setTimeout(()=>cp.textContent='Copy email',2200)});
 }
 
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u)?u:'#';
+const NEWS='https://raw.githubusercontent.com/optimu55/mohamedabourafia-site/main/news-en.json?d='+new Date().toISOString().slice(0,13);
+fetch(NEWS,{cache:'no-cache'}).then(r=>r.ok?r:fetch('/news-en.json',{cache:'no-cache'})).catch(()=>fetch('/news-en.json',{cache:'no-cache'})).then(r=>r&&r.ok?r.json():null).then(n=>{
+ if(!n||!Array.isArray(n.items)||!n.items.length)return;
+ const up=Date.parse(n.updated); if(!up||Date.now()-up>4*864e5)return;
+ const one=n.items.map(i=>`<a href="${esc(safe(i.url))}" target="_blank" rel="noopener"><b class="t-${esc(i.tag)}">${esc(i.tag)}</b>${esc(i.title)}<small>${esc(i.source)}</small></a>`).join('');
+ const tr=document.getElementById('tr');
+ tr.innerHTML=`<div class="grp">${one}</div><div class="grp" aria-hidden="true">${one}</div>`;
+ tr.querySelectorAll('[aria-hidden] a').forEach(a=>a.tabIndex=-1);
+ document.getElementById('bl').textContent=n.bottom_line||'';
+ document.getElementById('bitems').innerHTML=n.items.slice(0,3).map(i=>`<li><a href="${esc(safe(i.url))}" target="_blank" rel="noopener"><span>${esc(i.title)}</span><small>${esc(i.tag)} · ${esc(i.source)}</small></a></li>`).join('');
+ const d=new Date(up);
+ document.getElementById('upd').textContent='Last updated: '+d.toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'Asia/Riyadh'})+' · My own summary from trusted sources; links go to the original article.';
+ document.getElementById('news').hidden=false;
+ requestAnimationFrame(()=>{const w=tr.firstElementChild.getBoundingClientRect().width;tr.style.setProperty('--d',Math.max(25,Math.round(w/45))+'s')});
+ const tk=document.getElementById('tk');
+ tk.addEventListener('touchstart',()=>tk.classList.add('hold'),{passive:true});
+ tk.addEventListener('touchend',()=>setTimeout(()=>tk.classList.remove('hold'),2500),{passive:true});
+}).catch(()=>{});
+}
 </script>
 </body>
 </html>
