@@ -230,13 +230,21 @@ const eps=[
 {n:'07',t:'أكتوبر الأسود: 1,500 هجوم بشهر واحد',d:'حسب The Economist الهجمات انفجرت في أكتوبر 2026. 3 خطوات تحمي أجهزتك وحساباتك اليوم.',k:'ريل',u:'https://www.instagram.com/reel/DhDusekvHOA/'},
 {n:'08',t:'مكالمة 10 دقائق طفّت فنادق MGM',d:'قصة حقيقية: مكالمة واحدة للدعم الفني كلّفت MGM قرابة 100 مليون دولار.',k:'قصة حقيقية',u:'https://www.instagram.com/reel/DhIvlBGtIa8/'},
 {n:'09',t:'مواعيد الأمن السيبراني في السعودية',d:'المواعيد والمتطلبات اللي لازم تعرفها شركتك قبل لا تفوتها.',k:'كاروسيل'},
-{n:'10',t:'الرئيس التنفيذي اللي ما كان هو',d:'مكالمة بصوت وصورة المدير… بس ما كان هو. كيف يخدعون الشركات بالتزييف العميق.',k:'ريل'}
+{n:'10',t:'مديرك يتصل… والصوت مزيّف',d:'حسب وزارة العدل الأمريكية: عصابة استنسخت أصوات مدراء وخدعت شركات ومستشفيات وبنك بأكثر من 129 مليون دولار. 3 خطوات توقفها.',k:'ريل',u:'https://www.instagram.com/reel/DhN43p2uCDe/',tt:'https://www.tiktok.com/@abourafia.cyberai/video/7721793132127440135'}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const out=eps.filter(e=>e.u).reverse();
-const nx=eps.find(e=>!e.u);
-document.getElementById('list').innerHTML=out.map(e=>`<a class="card" role="listitem" href="${esc(e.u)}" target="_blank" rel="noopener" title="${esc(e.d)}"><span class="top"><span class="num mono">#${esc(e.n)}</span><span class="tag">${esc(e.k)}</span></span><h3>${esc(e.t)}</h3><span class="go" aria-hidden="true">←</span></a>`).join('');
-if(nx)document.getElementById('next').innerHTML=`<div class="next"><p class="lab">الحلقة الجاية · #${esc(nx.n)}</p><h3>${esc(nx.t)}</h3><p>${esc(nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">تابعني عشان ما تفوتك <span class="ar">↗</span></a></div>`;
+// A post link must be a real post (instagram.com/reel/ or /p/), never the profile.
+const ok=u=>/^https:\/\/www\.instagram\.com\/(reel|p)\/[A-Za-z0-9_-]+\/?$/.test(u||'');
+const draw=list=>{
+ const out=list.filter(e=>ok(e.u)).reverse();
+ const nx=list.find(e=>!ok(e.u));
+ document.getElementById('list').innerHTML=out.map(e=>`<a class="card" role="listitem" href="${esc(e.u)}" target="_blank" rel="noopener" title="${esc(e.d)}"><span class="top"><span class="num mono">#${esc(e.n)}</span><span class="tag">${esc(e.k)}</span></span><h3>${esc(e.t)}</h3><span class="go" aria-hidden="true">←</span></a>`).join('');
+ document.getElementById('next').innerHTML=nx?`<div class="next"><p class="lab">الحلقة الجاية · #${esc(nx.n)}</p><h3>${esc(nx.t)}</h3><p>${esc(nx.d)}</p><a class="btn solid" href="${IG}" target="_blank" rel="noopener">تابعني عشان ما تفوتك <span class="ar">↗</span></a></div>`:'';
+};
+draw(eps);
+// Newest list comes from the repo, so a new episode only needs a push (no redeploy).
+fetch('https://raw.githubusercontent.com/optimu55/mohamedabourafia-site/main/episodes.json?d='+new Date().toISOString().slice(0,16),{cache:'no-cache'})
+ .then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.episodes)&&j.episodes.length)draw(j.episodes)}).catch(()=>{});
 const cp=document.getElementById('cp');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('abourafia.cyberai@gmail.com');cp.textContent='تم النسخ ✓'}catch(_){cp.textContent='abourafia.cyberai@gmail.com'}setTimeout(()=>cp.textContent='انسخ الإيميل',2200)});
 }
