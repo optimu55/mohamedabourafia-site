@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T08:15:00+03:00",
-  "bottom_line": "عطلة نهاية أسبوع هادئة نسبياً، لكن ثغرة Exchange المحلية ما زالت بلا تحديث نهائي. فعّل الحماية المؤقتة، وحدّث خوادم IIS وDrupal وPingAM اليوم.",
+  "updated": "2026-12-21T08:20:00+03:00",
+  "bottom_line": "ثغرة Exchange المحلية ما زالت بلا تحديث نهائي، وموجة هجمات تضرب أستراليا. فعّل الحماية المؤقتة، وحدّث Keycloak وMitel اليوم، وراجع حسابات الدخول الموحّد.",
   "items": [
-    {"tag": "حرج", "title": "ثغرة يوم صفر في خوادم Exchange المحلية تُستغل فعلياً ولا يوجد تحديث نهائي بعد، والحماية المؤقتة متاحة", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"},
-    {"tag": "حرج", "title": "مهاجمون بأداة مدعومة بالذكاء الاصطناعي اخترقوا نظام تنبيهات الطوارئ في وزارة العدل الأمريكية عبر ثغرة في خوادم IIS", "source": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"},
-    {"tag": "مهم", "title": "اليوم آخر مهلة أمريكية لإصلاح ثغرات مستغلة فعلياً في Drupal وPingAM؛ حدّث أنظمتك الآن", "source": "SecurityWeek", "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"},
-    {"tag": "مهم", "title": "أورلن البولندية تستعيد توزيع الوقود تدريجياً بعد هجوم فدية، وتاورون تواصل التحقيق في تسريب بيانات العملاء", "source": "The Record", "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"},
-    {"tag": "مهم", "title": "سرقات العملات المشفرة تبلغ رقماً قياسياً يقارب 10 مليارات دولار في 2026، ومعظمها يُنسب لكوريا الشمالية", "source": "The Record", "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"},
-    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات بصفحات دخول مزيفة ورموز QR", "source": "Dark Reading", "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"}
+    {"tag": "حرج", "title": "ثغرة يوم صفر في خوادم Exchange المحلية ما زالت تُستغل ولا يوجد تحديث نهائي، والحماية المؤقتة ضرورية", "source": "Microsoft", "url": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442"},
+    {"tag": "مهم", "title": "وزارة الداخلية الأسترالية تحقق في هجوم إلكتروني أوقف بعض خدماتها الإلكترونية وسط موجة هجمات على البلاد", "source": "ABC News", "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"},
+    {"tag": "مهم", "title": "ثغرة حرجة في Keycloak تتيح الدخول بحساب مدير، ومحققون يشتبهون في استغلالها؛ التحديث متاح", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"},
+    {"tag": "مهم", "title": "اليوم آخر مهلة أمريكية لإصلاح ثماني ثغرات مستغلة فعلياً في أنظمة اتصالات Mitel", "source": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"},
+    {"tag": "مهم", "title": "اختراق منصة Yotpo للتجارة الإلكترونية يكشف بيانات عملاء متاجر أسترالية كبرى؛ احذر رسائل التصيد", "source": "SBS News", "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"},
+    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية وطاقة في السعودية والإمارات بصفحات دخول مزيفة", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"}
   ]
 }
