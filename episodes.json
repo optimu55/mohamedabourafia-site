@@ -1,68 +1,95 @@
 {
- "updated": "2026-12-21T21:55:00+03:00",
- "note": "Episodes oldest first. A card shows only with its own post link (u). Never a profile link.",
+ "updated": "2026-12-21T22:10:00+03:00",
+ "note": "Episodes oldest first. Arabic: t/d/k, English: te/de/ke. A card shows only with its own post link (u: instagram.com/reel/... or /p/...), on both / and /en/. Never a profile link.",
  "episodes": [
   {
    "n": "01",
    "t": "التشفير ما بعد الكمّي",
    "d": "ليش لازم شركتك تبدأ الانتقال للتشفير الجديد من الحين.",
    "k": "كاروسيل",
-   "u": "https://www.instagram.com/p/DgsffVdl1kH/"
+   "u": "https://www.instagram.com/p/DgsffVdl1kH/",
+   "te": "Post-quantum cryptography",
+   "de": "Why your company should start moving to the new encryption now.",
+   "ke": "Carousel"
   },
   {
    "n": "02",
    "t": "اسرق الآن، وفُكّ التشفير لاحقًا",
    "d": "المهاجم يسرق بياناتك المشفّرة اليوم وينتظر اليوم اللي يقدر يفكّها فيه.",
    "k": "ريل",
-   "u": "https://www.instagram.com/reel/Dgxt4FoAMp_/"
+   "u": "https://www.instagram.com/reel/Dgxt4FoAMp_/",
+   "te": "Steal now, decrypt later",
+   "de": "Attackers steal your encrypted data today and wait for the day they can crack it.",
+   "ke": "Reel"
   },
   {
    "n": "03",
    "t": "أحد يقرأ واتسابك الحين",
    "d": "حيلة GhostPairing: كود ربط واحد يخلّي المخترق يقرأ رسايلك بدون باسورد. تأكد من الأجهزة المرتبطة في 5 ثواني.",
    "k": "ريل",
-   "u": "https://www.instagram.com/reel/Dg2u8_fuHwk/"
+   "u": "https://www.instagram.com/reel/Dg2u8_fuHwk/",
+   "te": "Someone is reading your WhatsApp right now",
+   "de": "The GhostPairing trick: one pairing code lets a hacker read your messages without a password. Check your linked devices in 5 seconds.",
+   "ke": "Reel"
   },
   {
    "n": "04",
    "t": "الهاكر اللي ما ينام",
    "d": "هجمات يديرها ذكاء اصطناعي تشتغل ليل نهار. هل دفاعك يلحق عليها؟",
    "k": "ريل",
-   "u": "https://www.instagram.com/reel/Dg5bjOnh4mg/"
+   "u": "https://www.instagram.com/reel/Dg5bjOnh4mg/",
+   "te": "The hacker who never sleeps",
+   "de": "AI-run attacks work day and night. Can your defence keep up?",
+   "ke": "Reel"
   },
   {
    "n": "05",
    "t": "صانعه ما يعرف كيف يشتغل",
    "d": "رئيس أنثروبيك قال: «ما نعرف كيف يشتغل». 3 أشياء لازم تسويها قبل تعطي الذكاء الاصطناعي أسرارك.",
    "k": "ريل",
-   "u": "https://www.instagram.com/reel/Dg-lK-VBFFD/"
+   "u": "https://www.instagram.com/reel/Dg-lK-VBFFD/",
+   "te": "Even its maker doesn't know how it works",
+   "de": "Anthropic's CEO admitted they don't fully understand how it works. 3 things to do before you give AI your secrets.",
+   "ke": "Reel"
   },
   {
    "n": "06",
    "t": "هاكر بالذكاء الاصطناعي يخترق في 3 ساعات",
    "d": "تحذير رسمي من الـFBI عن أداة ARTEX. وش تسوي اليوم لك ولشركتك.",
    "k": "كاروسيل",
-   "u": "https://www.instagram.com/p/DhBqi8UCZav/"
+   "u": "https://www.instagram.com/p/DhBqi8UCZav/",
+   "te": "AI hacker breaks in within 3 hours",
+   "de": "An official FBI warning about the ARTEX tool. What to do today, for you and your company.",
+   "ke": "Carousel"
   },
   {
    "n": "07",
    "t": "أكتوبر الأسود: 1,500 هجوم بشهر واحد",
    "d": "حسب The Economist الهجمات انفجرت في أكتوبر 2026. 3 خطوات تحمي أجهزتك وحساباتك اليوم.",
    "k": "ريل",
-   "u": "https://www.instagram.com/reel/DhDusekvHOA/"
+   "u": "https://www.instagram.com/reel/DhDusekvHOA/",
+   "te": "Black October: 1,500 attacks in one month",
+   "de": "According to The Economist, attacks exploded in October 2026. 3 steps to protect your devices and accounts today.",
+   "ke": "Reel"
   },
   {
    "n": "08",
    "t": "مكالمة 10 دقائق طفّت فنادق MGM",
    "d": "قصة حقيقية: مكالمة واحدة للدعم الفني كلّفت MGM قرابة 100 مليون دولار.",
    "k": "قصة حقيقية",
-   "u": "https://www.instagram.com/reel/DhIvlBGtIa8/"
+   "u": "https://www.instagram.com/reel/DhIvlBGtIa8/",
+   "te": "A 10-minute call that shut down MGM's hotels",
+   "de": "True story: one help-desk call cost MGM about $100 million.",
+   "ke": "True story"
   },
   {
    "n": "09",
    "t": "مواعيد الأمن السيبراني في السعودية",
    "d": "المواعيد والمتطلبات اللي لازم تعرفها شركتك قبل لا تفوتها.",
-   "k": "كاروسيل"
+   "k": "كاروسيل",
+   "te": "Cybersecurity deadlines in Saudi Arabia",
+   "de": "The dates and requirements your company needs to know before it misses them.",
+   "ke": "Carousel"
   },
   {
    "n": "10",
@@ -70,7 +97,10 @@
    "d": "حسب وزارة العدل الأمريكية: عصابة استنسخت أصوات مدراء وخدعت شركات ومستشفيات وبنك بأكثر من 129 مليون دولار. 3 خطوات توقفها.",
    "k": "ريل",
    "u": "https://www.instagram.com/reel/DhN43p2uCDe/",
-   "tt": "https://www.tiktok.com/@abourafia.cyberai/video/7721793132127440135"
+   "tt": "https://www.tiktok.com/@abourafia.cyberai/video/7721793132127440135",
+   "te": "Your boss calls… but the voice is fake",
+   "de": "According to the US Justice Department, a gang allegedly cloned executives’ voices and tricked companies, hospitals and a bank out of more than $129 million. 3 steps to stop it.",
+   "ke": "Reel"
   }
  ]
 }
