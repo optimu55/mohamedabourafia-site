@@ -1,12 +1,42 @@
 {
-  "updated": "2026-12-21T08:20:00+03:00",
-  "bottom_line": "ثغرة Exchange المحلية ما زالت بلا تحديث نهائي، وموجة هجمات تضرب أستراليا. فعّل الحماية المؤقتة، وحدّث Keycloak وMitel اليوم، وراجع حسابات الدخول الموحّد.",
-  "items": [
-    {"tag": "حرج", "title": "ثغرة يوم صفر في خوادم Exchange المحلية ما زالت تُستغل ولا يوجد تحديث نهائي، والحماية المؤقتة ضرورية", "source": "Microsoft", "url": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442"},
-    {"tag": "مهم", "title": "وزارة الداخلية الأسترالية تحقق في هجوم إلكتروني أوقف بعض خدماتها الإلكترونية وسط موجة هجمات على البلاد", "source": "ABC News", "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"},
-    {"tag": "مهم", "title": "ثغرة حرجة في Keycloak تتيح الدخول بحساب مدير، ومحققون يشتبهون في استغلالها؛ التحديث متاح", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"},
-    {"tag": "مهم", "title": "اليوم آخر مهلة أمريكية لإصلاح ثماني ثغرات مستغلة فعلياً في أنظمة اتصالات Mitel", "source": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"},
-    {"tag": "مهم", "title": "اختراق منصة Yotpo للتجارة الإلكترونية يكشف بيانات عملاء متاجر أسترالية كبرى؛ احذر رسائل التصيد", "source": "SBS News", "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"},
-    {"tag": "الخليج", "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية وطاقة في السعودية والإمارات بصفحات دخول مزيفة", "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"}
-  ]
+ "updated": "2026-12-22T16:24:00+03:00",
+ "bottom_line": "حدّث أجهزة آيفون وآيباد فوراً بسبب ثغرة مستغلة، وأبقِ الحماية المؤقتة لخوادم Exchange مفعّلة، واحذر رسائل التصيّد المرتبطة بالبريد والشحن في موسم الأعياد.",
+ "items": [
+  {
+   "tag": "حرج",
+   "title": "آبل تسد ثغرة في آيفون وآيباد استُغلت في هجمات موجّهة؛ التحديث إلى iOS 27.3.1 ضروري الآن",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+  },
+  {
+   "tag": "حرج",
+   "title": "ثغرة بريد Outlook على الويب في خوادم Exchange المحلية ما زالت تُستغل دون إصلاح نهائي",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  },
+  {
+   "tag": "مهم",
+   "title": "اختراق بوابة مختبرات Quest Diagnostics يكشف بيانات نحو 2.45 مليون مريض في أمريكا",
+   "source": "The Record",
+   "url": "https://therecord.media/quest-cyberattack-data-sec"
+  },
+  {
+   "tag": "مهم",
+   "title": "البريد الأمريكي يحقق في هجوم سيبراني، ومجموعة تزعم سرقة قواعد بيانات حسب رواية المهاجمين",
+   "source": "Cyber Security News",
+   "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach/"
+  },
+  {
+   "tag": "مهم",
+   "title": "أمريكا توجه اتهامات لشخصين يُشتبه بانتمائهما لعصابة ShinyHunters وإدارة منتدى BreachForums",
+   "source": "The Record",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+  },
+  {
+   "tag": "مهم",
+   "title": "يوروستار تكشف تسرب بيانات ركاب ورحلات ديسمبر عبر تطبيق لمزوّد خارجي",
+   "source": "The Record",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+  }
+ ]
 }
