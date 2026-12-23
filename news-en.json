@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-22T16:24:00+03:00",
- "bottom_line": "Update iPhones and iPads now for an exploited flaw, keep the temporary Exchange protection switched on, and watch for holiday-season postal and delivery phishing.",
+ "updated": "2026-12-23T08:05:00+03:00",
+ "bottom_line": "Today's attacks target cloud identities: rotate credentials shared with service providers, audit admin accounts in Microsoft cloud tenants, and update iPhones now.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Apple fixes an iPhone and iPad flaw exploited in targeted attacks; update to iOS 27.3.1 now",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   "title": "IT service-management cloud provider pulls its platform offline after an AI-driven attack stole customer credentials",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
   },
   {
    "tag": "Critical",
-   "title": "Outlook Web Access flaw in on-premises Exchange is still being exploited with no permanent fix",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+   "title": "Hackers break into an Australian distributor's Microsoft cloud partner systems and reach 62 customer tenants",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
   },
   {
    "tag": "Important",
-   "title": "Breach of Quest Diagnostics lab portal exposes data on about 2.45 million US patients",
+   "title": "US cyber agency flags two actively exploited flaws in ServiceNow's AI Platform and in iPhones and iPads",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "tag": "Important",
+   "title": "US Postal Service says it contained a cyberattack after an extortion group posted data it claims to have stolen",
    "source": "The Record",
-   "url": "https://therecord.media/quest-cyberattack-data-sec"
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
   },
   {
    "tag": "Important",
-   "title": "US Postal Service investigates a cyberattack; a group claims it stole databases, according to the attackers",
-   "source": "Cyber Security News",
-   "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach/"
+   "title": "Digital signage provider's cloud breached; attackers pushed crypto-mining code to customers' screens",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
   },
   {
-   "tag": "Important",
-   "title": "US charges two alleged ShinyHunters members accused of running the BreachForums hacking forum",
-   "source": "The Record",
-   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
-  },
-  {
-   "tag": "Important",
-   "title": "Eurostar discloses leak of passenger and December journey data through a third-party provider's app",
-   "source": "The Record",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+   "tag": "Gulf",
+   "title": "Hack-for-hire group targets government, investment and energy bodies in Saudi Arabia and the UAE with tailored phishing",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
   }
  ]
 }

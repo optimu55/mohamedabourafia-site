@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-22T16:24:00+03:00",
- "bottom_line": "حدّث أجهزة آيفون وآيباد فوراً بسبب ثغرة مستغلة، وأبقِ الحماية المؤقتة لخوادم Exchange مفعّلة، واحذر رسائل التصيّد المرتبطة بالبريد والشحن في موسم الأعياد.",
+ "updated": "2026-12-23T08:05:00+03:00",
+ "bottom_line": "هجمات اليوم تستهدف الهويات السحابية: غيّر بيانات الدخول المشتركة مع مزوّدي الخدمة، وراجع صلاحيات المسؤولين في حسابات مايكروسوفت السحابية، وحدّث أجهزة آيفون.",
  "items": [
   {
    "tag": "حرج",
-   "title": "آبل تسد ثغرة في آيفون وآيباد استُغلت في هجمات موجّهة؛ التحديث إلى iOS 27.3.1 ضروري الآن",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   "title": "مزوّد سحابي لإدارة خدمات تقنية المعلومات يوقف منصته بعد هجوم آلي بالذكاء الاصطناعي سرق بيانات دخول عملاء",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
   },
   {
    "tag": "حرج",
-   "title": "ثغرة بريد Outlook على الويب في خوادم Exchange المحلية ما زالت تُستغل دون إصلاح نهائي",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+   "title": "اختراق بيئات شركاء مايكروسوفت السحابية لدى موزّع أسترالي والوصول إلى 62 حساب عميل",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
   },
   {
    "tag": "مهم",
-   "title": "اختراق بوابة مختبرات Quest Diagnostics يكشف بيانات نحو 2.45 مليون مريض في أمريكا",
+   "title": "وكالة الأمن السيبراني الأمريكية تحذّر من ثغرتين مستغلتين في منصة ServiceNow وأجهزة آيفون وآيباد",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "tag": "مهم",
+   "title": "البريد الأمريكي يؤكد احتواء هجوم سيبراني بعد أن نشرت مجموعة ابتزاز عيّنة بيانات حسب رواية المهاجمين",
    "source": "The Record",
-   "url": "https://therecord.media/quest-cyberattack-data-sec"
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
   },
   {
    "tag": "مهم",
-   "title": "البريد الأمريكي يحقق في هجوم سيبراني، ومجموعة تزعم سرقة قواعد بيانات حسب رواية المهاجمين",
-   "source": "Cyber Security News",
-   "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach/"
+   "title": "اختراق سحابة مزوّد شاشات عرض رقمية ودفع برنامج تعدين عملات رقمية إلى شاشات العملاء",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
   },
   {
-   "tag": "مهم",
-   "title": "أمريكا توجه اتهامات لشخصين يُشتبه بانتمائهما لعصابة ShinyHunters وإدارة منتدى BreachForums",
-   "source": "The Record",
-   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
-  },
-  {
-   "tag": "مهم",
-   "title": "يوروستار تكشف تسرب بيانات ركاب ورحلات ديسمبر عبر تطبيق لمزوّد خارجي",
-   "source": "The Record",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+   "tag": "الخليج",
+   "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات برسائل تصيّد مخصّصة",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
   }
  ]
 }
