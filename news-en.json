@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-23T08:05:00+03:00",
- "bottom_line": "Today's attacks target cloud identities: rotate credentials shared with service providers, audit admin accounts in Microsoft cloud tenants, and update iPhones now.",
+ "updated": "2026-12-24T07:59:42+03:00",
+ "bottom_line": "Cloud identities stay the main target: rotate credentials shared with service providers, update ServiceNow and iPhones now, and stay alert for attacks over the holidays.",
  "items": [
   {
    "tag": "Critical",
-   "title": "IT service-management cloud provider pulls its platform offline after an AI-driven attack stole customer credentials",
+   "title": "AI-driven attack keeps an IT service-management cloud offline after customer credentials were stolen",
    "source": "CyberScoop",
    "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
   },
   {
    "tag": "Critical",
-   "title": "Hackers break into an Australian distributor's Microsoft cloud partner systems and reach 62 customer tenants",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   "title": "US cyber agency sets a Christmas deadline to fix exploited flaws in ServiceNow's AI Platform and iPhones",
+   "source": "SC World",
+   "url": "https://www.scworld.com/brief/cisa-adds-servicenow-and-apple-vulnerabilities-to-known-exploited-catalog"
   },
   {
    "tag": "Important",
-   "title": "US cyber agency flags two actively exploited flaws in ServiceNow's AI Platform and in iPhones and iPads",
-   "source": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   "title": "Cyber incident disrupts electronic systems and phone lines at US hospital network Orlando Health",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
   },
   {
    "tag": "Important",
-   "title": "US Postal Service says it contained a cyberattack after an extortion group posted data it claims to have stolen",
+   "title": "Payment card data of about 4.4 million Guitar Center online shoppers stolen via a legacy server",
    "source": "The Record",
-   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
   },
   {
    "tag": "Important",
-   "title": "Digital signage provider's cloud breached; attackers pushed crypto-mining code to customers' screens",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+   "title": "AI agents used in a hacking campaign targeting US and European defense suppliers",
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
   },
   {
    "tag": "Gulf",

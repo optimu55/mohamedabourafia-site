@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-23T08:05:00+03:00",
- "bottom_line": "هجمات اليوم تستهدف الهويات السحابية: غيّر بيانات الدخول المشتركة مع مزوّدي الخدمة، وراجع صلاحيات المسؤولين في حسابات مايكروسوفت السحابية، وحدّث أجهزة آيفون.",
+ "updated": "2026-12-24T07:59:42+03:00",
+ "bottom_line": "الهوية والخدمات السحابية في مرمى المهاجمين: غيّر بيانات الاعتماد المشتركة مع مزودي الخدمات، وحدّث ServiceNow وأجهزة iPhone فورًا، وارفع الجاهزية خلال العطلات.",
  "items": [
   {
    "tag": "حرج",
-   "title": "مزوّد سحابي لإدارة خدمات تقنية المعلومات يوقف منصته بعد هجوم آلي بالذكاء الاصطناعي سرق بيانات دخول عملاء",
+   "title": "هجوم بأدوات ذكاء اصطناعي يُبقي منصة سحابية لإدارة خدمات تقنية المعلومات متوقفة بعد سرقة بيانات اعتماد العملاء",
    "source": "CyberScoop",
    "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
   },
   {
    "tag": "حرج",
-   "title": "اختراق بيئات شركاء مايكروسوفت السحابية لدى موزّع أسترالي والوصول إلى 62 حساب عميل",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   "title": "الوكالة الأمريكية للأمن السيبراني تمهل الجهات حتى 25 ديسمبر لسد ثغرات مستغلة في منصة ServiceNow وأجهزة iPhone",
+   "source": "SC World",
+   "url": "https://www.scworld.com/brief/cisa-adds-servicenow-and-apple-vulnerabilities-to-known-exploited-catalog"
   },
   {
    "tag": "مهم",
-   "title": "وكالة الأمن السيبراني الأمريكية تحذّر من ثغرتين مستغلتين في منصة ServiceNow وأجهزة آيفون وآيباد",
-   "source": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   "title": "حادث سيبراني يعطّل الأنظمة الإلكترونية والهواتف في شبكة مستشفيات Orlando Health الأمريكية",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
   },
   {
    "tag": "مهم",
-   "title": "البريد الأمريكي يؤكد احتواء هجوم سيبراني بعد أن نشرت مجموعة ابتزاز عيّنة بيانات حسب رواية المهاجمين",
+   "title": "سرقة بيانات بطاقات دفع لنحو 4.4 مليون عميل تسوقوا إلكترونيًا من Guitar Center",
    "source": "The Record",
-   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
   },
   {
    "tag": "مهم",
-   "title": "اختراق سحابة مزوّد شاشات عرض رقمية ودفع برنامج تعدين عملات رقمية إلى شاشات العملاء",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+   "title": "وكلاء ذكاء اصطناعي يُستخدمون في حملة اختراق تستهدف موردي الدفاع في أمريكا وأوروبا",
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
   },
   {
    "tag": "الخليج",
-   "title": "مجموعة قرصنة مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات برسائل تصيّد مخصّصة",
+   "title": "مجموعة اختراق مأجورة تستهدف جهات حكومية واستثمارية وطاقة في السعودية والإمارات برسائل تصيد مُعدّة بعناية",
    "source": "Dark Reading",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
   }
