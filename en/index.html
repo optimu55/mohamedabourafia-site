@@ -15,6 +15,7 @@
 <link rel="alternate" hreflang="x-default" href="https://mohamedabourafia.com/">
 <meta name="claude:search" content="A link-in-bio page in English for a cybersecurity and AI Instagram creator. Visitors see a profile header over a navy blueprint drawing of a cracked padlock, then a swipeable row of square episode tiles for each reel and carousel, and a contact block. Dark navy and amber, like a Linktree or personal links page.">
 <meta name="theme-color" content="#0D1526">
+<script src="/ga.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -207,7 +208,7 @@ a.card:hover,a.card:focus-visible{border-color:var(--amber);transform:translateY
 <p>For any question or collaboration, book a short meeting, or message me by email or on Instagram and I’ll get back to you.</p>
 <a class="mail mono" href="mailto:abourafia.cyberai@gmail.com">abourafia.cyberai@gmail.com</a>
 <div class="row">
-<a class="btn solid" href="https://calendly.com/abourafia-cyberai/30min" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a meeting (30 min) <span class="ar">↗</span></a>
+<a class="btn solid" href="https://calendly.com/abourafia-cyberai/30min" data-book="home_contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a meeting (30 min) <span class="ar">↗</span></a>
 <a class="btn" href="mailto:abourafia.cyberai@gmail.com">Send an email <span class="ar">↗</span></a>
 <button class="btn" id="cp" type="button">Copy email</button>
 <a class="btn" href="https://ig.me/m/abourafia.cyberai" target="_blank" rel="noopener">Message on Instagram <span class="ar">↗</span></a>
@@ -281,5 +282,6 @@ fetch(NEWS,{cache:'no-cache'}).then(r=>r.ok?r:fetch('/news-en.json',{cache:'no-c
 }).catch(()=>{});
 }
 </script>
+<script src="/book.js" defer></script>
 </body>
 </html>
