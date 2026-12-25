@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-24T07:59:42+03:00",
- "bottom_line": "Cloud identities stay the main target: rotate credentials shared with service providers, update ServiceNow and iPhones now, and stay alert for attacks over the holidays.",
+ "updated": "2026-12-25T08:05:00+03:00",
+ "bottom_line": "Stolen credentials at cloud providers are today's main risk: rotate passwords shared with service providers, patch Movable Type and CatDV now, and stay alert over the holidays.",
  "items": [
   {
    "tag": "Critical",
-   "title": "AI-driven attack keeps an IT service-management cloud offline after customer credentials were stolen",
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+   "title": "Cloud database platform breach exposes data and passwords of 11 customers after a zero-day intrusion",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
   },
   {
    "tag": "Critical",
-   "title": "US cyber agency sets a Christmas deadline to fix exploited flaws in ServiceNow's AI Platform and iPhones",
-   "source": "SC World",
-   "url": "https://www.scworld.com/brief/cisa-adds-servicenow-and-apple-vulnerabilities-to-known-exploited-catalog"
+   "title": "US cyber agency orders fixes by 26 Dec for actively exploited flaws in Movable Type and Quantum CatDV",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
   },
   {
    "tag": "Important",
-   "title": "Cyber incident disrupts electronic systems and phone lines at US hospital network Orlando Health",
-   "source": "Becker's Hospital Review",
-   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
-  },
-  {
-   "tag": "Important",
-   "title": "Payment card data of about 4.4 million Guitar Center online shoppers stolen via a legacy server",
+   "title": "Ransomware disrupts Omaha city services as three US states declare emergencies over attacks on unemployment systems",
    "source": "The Record",
-   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
   },
   {
    "tag": "Important",
-   "title": "AI agents used in a hacking campaign targeting US and European defense suppliers",
+   "title": "Vendor breach puts up to 27.57 million records of Japanese insurer Sompo's customers at risk",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+  },
+  {
+   "tag": "Important",
+   "title": "US Postal Service contains a cyberattack; an extortion group claims data theft, according to the attackers",
    "source": "The Record",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
   },
   {
    "tag": "Gulf",
-   "title": "Hack-for-hire group targets government, investment and energy bodies in Saudi Arabia and the UAE with tailored phishing",
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+   "title": "Saudi National Cybersecurity Authority updates national encryption standards to prepare for quantum computing risks",
+   "source": "Saudi Gazette",
+   "url": "https://saudigazette.com.sa/article/667182/saudi-arabia/saudi-arabia-strengthens-cybersecurity-readiness-against-quantum-computing-and-ai-threats"
   }
  ]
 }
