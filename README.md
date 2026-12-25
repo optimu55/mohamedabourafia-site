@@ -2,7 +2,7 @@
 
 Link-in-bio site for @abourafia.cyberai, hosted on Cloudflare Pages project "mohamedabourafia".
 
-**Deploys are NOT automatic.** The Pages project is a direct-upload project, not linked to this repo. After changing index.html, zip index.html, en/index.html (keep the en/ folder, including en/book/ and en/news/), book/, news/, _redirects, briefs.json, ga.js, book.js, thanks.js, me.jpg, me-og.jpg, news.json, news-en.json and episodes.json and upload them under Create deployment (Production) in the Cloudflare dashboard. news.json, news-en.json and episodes.json alone need no deploy, because the page reads it from raw.githubusercontent.com.
+**Deploys:** `.github/workflows/deploy.yml` deploys every push to main to the Pages project with Wrangler, once the repository secrets CLOUDFLARE_API_TOKEN (permission "Cloudflare Pages: Edit") and CLOUDFLARE_ACCOUNT_ID are set. Without them, deploy by hand: after changing index.html, zip index.html, en/index.html (keep the en/ folder, including en/book/ and en/news/), book/, news/, _redirects, briefs.json, ga.js, book.js, thanks.js, me.jpg, me-og.jpg, news.json, news-en.json and episodes.json and upload them under Create deployment (Production) in the Cloudflare dashboard. news.json, news-en.json and episodes.json alone need no deploy, because the page reads it from raw.githubusercontent.com.
 
 - `index.html` — the Arabic page (main/default, at /).
 - `en/index.html` — the English page (at /en/), with a language switch on both pages. Both read the same episodes.json; English text is in te/de/ke, Arabic in t/d/k. Every new episode needs both, so it appears on both pages.
