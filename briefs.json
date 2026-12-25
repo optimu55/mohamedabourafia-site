@@ -1,0 +1,150 @@
+{
+ "updated": "2026-12-25T22:40:00+03:00",
+ "briefs": [
+  {
+   "id": "2026-12-25-scylla-cloud-breach",
+   "date": "2026-12-25",
+   "tag": "critical",
+   "ar": {
+    "title": "اختراق منصة Scylla Cloud: المهاجم وصل لكلمات مرور قواعد بيانات العملاء",
+    "summary": "مهاجم استغل ثغرة في خدمة داخلية عند مزوّد قواعد بيانات سحابية، ووصل لكلمات مرور قواعد بيانات عملائه، وسحب بيانات من عدد قليل منها.",
+    "happened": [
+     "بين 16 و19 ديسمبر 2026 دخل مهاجم أنظمة Scylla Cloud، وقرأ بيانات الدخول اللي تستخدمها الشركة لتشغيل قواعد بيانات العملاء، ووصل لنظام التحكم.",
+     "فتح المهاجم منافذ في جدار الحماية لبعض قواعد البيانات، والشركة رصدت خروج بيانات من عدد قليل منها.",
+     "حسب تقرير باحثين مستقلين، الدخول بدأ بثغرة في خدمة داخلية مكشوفة على الإنترنت، ومنها سرق توكن إدارة أنظمة البناء والنشر."
+    ],
+    "affected": "عملاء Scylla Cloud: الشركة أبلغت 11 عميلًا باختراق بياناتهم، وأرسلت إيميل لكل عملاء المنصة. نسخ ScyllaDB اللي تشتغل عندك (Enterprise والمفتوحة المصدر) غير متأثرة حسب الشركة. والدرس يخص أي شركة تسلّم قواعد بياناتها لمزوّد سحابي.",
+    "steps": [
+     "لو تستخدم Scylla Cloud: غيّر كلمة مرور كل مستخدم في قواعد بياناتك الحين.",
+     "راجع قائمة عناوين IP المسموحة، واحذف أي عنوان ما تعرفه، وأي مستخدم أو صلاحية ما أنشأتها (مثل scylla_user).",
+     "راجع جدار الحماية والسجلات من 14 ديسمبر وطالع، وطلّع توكنات API جديدة.",
+     "لأي مزوّد سحابي: اعرف وش كلمات المرور والمفاتيح اللي عنده باسمك، وخلّ تغييرها سهل وسريع."
+    ]
+   },
+   "en": {
+    "title": "Scylla Cloud breach: attacker reached customers' database passwords",
+    "summary": "An attacker exploited a flaw in an internal service at a cloud database provider, reached the passwords for customers' databases, and pulled data from a small number of them.",
+    "happened": [
+     "Between 16 and 19 December 2026 an attacker got into Scylla Cloud, read the credentials the company uses to run customer databases, and reached its control plane.",
+     "The attacker opened firewall access to some databases, and the company saw data leave a small number of them.",
+     "According to independent researchers, the intrusion started with a flaw in an internet-facing internal service, which led to a stolen build-system admin token."
+    ],
+    "affected": "Scylla Cloud customers: the company notified 11 customers of a data breach and emailed every customer on the platform. Self-run ScyllaDB (Enterprise and open source) is not affected, according to the company. The lesson applies to any company that hands its databases to a cloud provider.",
+    "steps": [
+     "If you use Scylla Cloud: change the password of every database user now.",
+     "Review your allowed IP list and remove addresses you don't recognise, plus any user, role or permission you didn't create (such as scylla_user).",
+     "Check firewall rules and logs from 14 December onward, and issue new API tokens.",
+     "For any cloud provider: know which passwords and keys it holds for you, and make rotating them quick and easy."
+    ]
+   },
+   "sources": [
+    {
+     "name": "ScyllaDB incident update",
+     "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-catdv-zero-days",
+   "date": "2026-12-25",
+   "tag": "critical",
+   "ar": {
+    "title": "ثغرتان مستغلتان في Quantum CatDV: حدّث للإصدار 10.8.1 الحين",
+    "summary": "مهاجمون استغلوا ثغرتين في خادم CatDV لإدارة ملفات الفيديو والميديا، وأنشأوا حسابات مدير بدون إذن. الوكالة الأمريكية للأمن السيبراني أضافتهما لقائمة الثغرات المستغلة.",
+    "happened": [
+     "الثغرة الأولى تسمح للمهاجم ينشئ حساب مدير من بعيد، والثانية حقن أوامر في قاعدة البيانات.",
+     "الشركة رصدت استغلال الثغرتين عند عميل واحد: أنشأ المهاجمون حسابات مدير، ودخلوا فيها، وكتبوا ملفات على الخادم.",
+     "في 23 ديسمبر أضافت الوكالة الأمريكية للأمن السيبراني (CISA) الثغرتين لقائمة الثغرات المستغلة، وطلبت من الجهات الفيدرالية ترقيعها قبل 26 ديسمبر."
+    ],
+    "affected": "أي جهة تشغّل خادم Quantum CatDV قبل الإصدار 10.8.1، خصوصًا فرق الإعلام والإنتاج ووكالات الإعلان اللي يكون الخادم عندها مكشوف على الإنترنت.",
+    "steps": [
+     "حدّث CatDV Server للإصدار 10.8.1. وإذا ما تقدر الحين، طفّ الخادم لين التحديث (هذا الحل المؤقت الوحيد حسب الشركة).",
+     "راجع حسابات المدير، واحذف أي حساب ما تعرفه.",
+     "دوّر في السجلات وعلى الخادم على أي نشاط غريب أو ملفات تشغيل ما تعرفها.",
+     "لا تخلّ الخادم مفتوح على الإنترنت مباشرة، وشغّل خدمته بمستخدم عادي مو بصلاحيات النظام."
+    ]
+   },
+   "en": {
+    "title": "Two exploited flaws in Quantum CatDV: update to 10.8.1 now",
+    "summary": "Attackers exploited two flaws in the CatDV media asset server and created unauthorised admin accounts. The US cyber agency added both to its list of exploited vulnerabilities.",
+    "happened": [
+     "The first flaw lets a remote attacker create an administrator account; the second is a SQL injection.",
+     "The vendor saw both exploited at one customer: the attackers created admin accounts, logged in with them and wrote files to the server.",
+     "On 23 December the US Cybersecurity and Infrastructure Security Agency (CISA) added both to its Known Exploited Vulnerabilities catalogue and told federal agencies to patch by 26 December."
+    ],
+    "affected": "Any organisation running Quantum CatDV Server before version 10.8.1, especially media, production and agency teams whose server is reachable from the internet.",
+    "steps": [
+     "Update CatDV Server to 10.8.1. If you can't yet, take the server offline until you can (the vendor's only listed workaround).",
+     "Review administrator accounts and remove any you don't recognise.",
+     "Check logs and the server for suspicious activity or unknown executable files.",
+     "Don't expose the server directly to the internet, and run its service as a normal user, not with system rights."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Quantum security bulletin",
+     "url": "https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability"
+    },
+    {
+     "name": "CISA KEV catalogue",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-sompo-vendor-breach",
+   "date": "2026-12-25",
+   "tag": "important",
+   "ar": {
+    "title": "اختراق عند مزوّد استبيانات يكشف بيانات عملاء شركة التأمين Sompo",
+    "summary": "أنظمة Sompo نفسها ما انخترقت، لكن مزوّد نظام استبيانات تتعامل معه انخترق، وتقدّر الشركة إن حوالي 27.57 مليون سجل ممكن تأثر.",
+    "happened": [
+     "في 4 ديسمبر 2026 دخل مخترقون خوادم نظام استبيانات العملاء عند المزوّد Scala Communications لحوالي 15 ساعة، ويمكن سحبوا بيانات.",
+     "البيانات تشمل أسماء وعناوين وأرقام جوال وإيميلات وتواريخ ميلاد وأرقام وثائق تأمين وإجابات استبيانات، وحسب الشركة ما تشمل حسابات بنكية ولا بطاقات.",
+     "العدد تقديري وما زال قيد التحقق: حوالي 27.57 مليون سجل، والشركة تقول ما عندها دليل على نشر البيانات أو استخدامها."
+    ],
+    "affected": "عملاء ووكلاء Sompo في اليابان، وموظفين حاليين وسابقين في المجموعة. والدرس لكل شركة: بيانات عملائك عند مزوّديك جزء من مسؤوليتك.",
+    "steps": [
+     "لو أنت عميل: انتبه لأي رسالة أو اتصال يذكر رقم وثيقتك ويطلب دفع أو بيانات، وتأكد من القناة الرسمية.",
+     "للشركات: اعمل قائمة بكل مزوّد عنده بيانات عملائك، حتى أدوات الاستبيانات والتسويق.",
+     "لا تعطي المزوّد إلا البيانات اللازمة، واحذف القديمة منها بشكل دوري.",
+     "اكتب في العقد مدة إبلاغك عن أي اختراق، وجرّب خطة الرد مع مزوّديك المهمين."
+    ]
+   },
+   "en": {
+    "title": "Breach at a survey vendor exposes customer data of insurer Sompo",
+    "summary": "Sompo's own systems weren't breached, but a survey-system vendor it uses was, and the company estimates about 27.57 million records may be affected.",
+    "happened": [
+     "On 4 December 2026 hackers got into servers hosting a customer survey system run by vendor Scala Communications for about 15 hours and may have taken data.",
+     "The data includes names, addresses, phone numbers, emails, dates of birth, policy numbers and survey answers; according to the company it excludes bank accounts and cards.",
+     "The count is an estimate still being checked: about 27.57 million records. The company says it has no evidence the data has been published or misused."
+    ],
+    "affected": "Sompo customers and agents in Japan, and current and former group employees. The lesson for every company: your customers' data held by your vendors is still your responsibility.",
+    "steps": [
+     "If you're a customer: be wary of any message or call that quotes your policy number and asks for payment or details; verify through official channels.",
+     "For companies: list every vendor that holds your customers' data, including survey and marketing tools.",
+     "Give vendors only the data they need, and delete old data on a schedule.",
+     "Put a breach-notification deadline in the contract, and rehearse your response with key vendors."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Sompo Japan notice (PDF)",
+     "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    }
+   ]
+  }
+ ]
+}

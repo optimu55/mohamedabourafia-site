@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أخبار ونصائح الأمن السيبراني | Mohamed Abourafia</title>
+<meta name="description" content="آخر هجمات واختراقات الأمن السيبراني بالعربي: وش صار، مين المتأثر، ووش تسوي الحين عشان تحمي شركتك.">
+<meta property="og:title" content="أخبار ونصائح الأمن السيبراني | Mohamed Abourafia">
+<meta property="og:description" content="آخر هجمات واختراقات الأمن السيبراني بالعربي: وش صار، مين المتأثر، ووش تسوي الحين عشان تحمي شركتك.">
+<meta property="og:image" content="https://mohamedabourafia.com/me-og.jpg">
+
+
+<link rel="icon" href="/me.jpg">
+<meta name="theme-color" content="#0D1526">
+<script src="/ga.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0D1526;--panel:#131E34;--line:#22314F;--ink:#F3EFE6;--mute:#A9B3C7;--amber:#F2A93B;--cyan:#6FD3E0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:560px;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px 0;max-width:620px;margin-inline:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px;font-weight:500}
+.pill.l{border-color:var(--amber)}
+.pill:hover,.pill:focus-visible{border-color:var(--amber);outline:none}
+.band{position:relative;height:150px;overflow:hidden;margin-top:10px;border-block:1px solid var(--line)}
+.band svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{text-align:center;margin-top:-46px;position:relative}
+.av{width:92px;height:92px;border-radius:50%;margin:0 auto 14px;border:3px solid var(--amber);overflow:hidden;box-shadow:0 0 0 6px var(--bg);background:var(--panel)}
+.av img{width:100%;height:100%;object-fit:cover;display:block}
+.kick{display:inline-block;margin:0 0 10px;padding:4px 12px;border-radius:999px;border:1px solid var(--amber);color:var(--amber);font-size:13px;font-weight:700}
+h1{font-size:clamp(26px,7vw,36px);line-height:1.2;letter-spacing:-.01em;margin:0 0 10px}
+h1 em{font-style:normal;color:var(--amber)}
+.lead{color:var(--mute);margin:0 auto 22px;font-size:16px;max-width:470px}
+.proof{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px}
+.proof li{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);text-align:start}
+.proof svg{flex:none;width:24px;height:24px;color:var(--amber);margin-top:2px}
+.proof b{display:block;font-weight:700;font-size:16px}
+.proof span{display:block;color:var(--mute);font-size:14px}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;padding:0 22px;border-radius:999px;background:var(--amber);color:#0D1526;font-weight:700;font-size:18px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.cta:hover,.cta:focus-visible{transform:translateY(-1px);box-shadow:0 8px 24px rgba(242,169,59,.25);outline:none}
+.cta svg{width:22px;height:22px}
+.meta{margin:12px 0 0;color:var(--mute);font-size:14px;text-align:center}
+.done{width:72px;height:72px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;border:3px solid var(--amber);color:var(--amber)}
+.done svg{width:34px;height:34px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+footer{padding:36px 16px 44px;text-align:center;color:var(--mute);font-size:13px}
+footer b{color:var(--ink);font-weight:500}
+bdi{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{margin-top:-30px}
+.sechead{text-align:center;margin:0 0 20px}
+.sechead h1{margin:6px 0 8px}
+.cards{display:grid;gap:12px;margin:0 0 26px}
+.card{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:border-color .2s,transform .2s}
+.card:hover,.card:focus-visible{border-color:var(--amber);transform:translateY(-1px);outline:none}
+.card h2{font-size:18px;line-height:1.35;margin:8px 0 6px}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.card .go{display:inline-block;margin-top:10px;color:var(--amber);font-weight:700;font-size:14px}
+.meta2{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;border:1px solid}
+.tag.critical{color:#FF8A7A;border-color:#FF8A7A}.tag.important{color:var(--amber);border-color:var(--amber)}.tag.gulf{color:var(--cyan);border-color:var(--cyan)}
+.empty{padding:18px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--mute)}
+article h1{font-size:clamp(24px,6.4vw,32px);line-height:1.25;margin:10px 0 10px}
+article .lead{margin:0 0 20px;text-align:start;max-width:none}
+article section{margin:0 0 18px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+article h2{font-size:17px;margin:0 0 8px;color:var(--amber)}
+article ul,article ol{margin:0;padding-inline-start:20px}
+article li{margin:0 0 6px}
+article section p{margin:0}
+.steps li::marker{color:var(--amber);font-weight:700}
+.src{font-size:14px;color:var(--mute)}
+.src a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.old{margin:0 0 16px;padding:10px 14px;border-radius:12px;border:1px solid var(--amber);color:var(--ink);font-size:14px}
+.old a{color:var(--amber);font-weight:700}
+.box{margin:6px 0 8px;padding:18px;border-radius:16px;border:1px solid var(--amber);background:linear-gradient(180deg,rgba(242,169,59,.08),transparent);text-align:center}
+.box h2{font-size:18px;margin:0 0 6px;color:var(--ink)}
+.box p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.box .row{margin-top:0}
+.soft{margin:14px 0 0;font-size:14px;color:var(--mute)}
+.soft a{color:var(--amber);font-weight:700}
+.load{color:var(--mute);text-align:center;padding:30px 0}
+article,.cards{text-align:start}
+</style>
+</head>
+<body>
+<nav class="top"><a class="pill" href="/">→ الصفحة الرئيسية</a><a class="pill l" href="/en/news/" hreflang="en" lang="en" id="sw">English</a></nav>
+<div class="band" aria-hidden="true"><svg viewBox="0 0 900 150" preserveAspectRatio="xMidYMid slice">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1B2944" stroke-width="1"/></pattern>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F2A93B" stop-opacity=".14"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="150" fill="#0D1526"/><rect width="900" height="150" fill="url(#g)"/><rect width="900" height="150" fill="url(#gl)"/>
+<g fill="none" stroke="#6FD3E0" stroke-width="1.4" opacity=".5"><path d="M40 40H260L300 75H380"/><path d="M40 115H240L280 85H380"/><path d="M860 35H650L610 70H520"/><path d="M860 120H670L630 85H520"/></g>
+<g fill="#6FD3E0"><circle cx="40" cy="40" r="4"/><circle cx="40" cy="115" r="4"/><circle cx="860" cy="35" r="4"/><circle cx="860" cy="120" r="4"/></g>
+</svg></div>
+<main class="wrap hero">
+<article id="art"><p class="load">جاري التحميل…</p></article>
+<div class="box"><h2>تبي التحديثات أول بأول؟</h2><p>أنشر قصص الاختراقات والتحذيرات المهمة على إنستغرام ويوتيوب.</p><div class="row"><a class="pill l" href="https://www.instagram.com/abourafia.cyberai/" target="_blank" rel="noopener">تابعني على إنستغرام ↗</a><a class="pill" href="https://www.youtube.com/@abourafia.cyberai" target="_blank" rel="noopener">يوتيوب ↗</a></div><p class="soft">شركتك تحتاج مساعدة في موضوع مثل هذا؟ <a href="/book/" data-book="news">احجز استشارة 30 دقيقة</a>.</p></div>
+<p class="meta">ملخص بكلماتي من مصادر رسمية وموثوقة، والروابط للمصدر الأصلي. للتوعية فقط.</p>
+</main>
+<footer><b>باحث دكتوراه</b> · آرائي شخصية ولا تمثّل أي جهة · الموقع يستخدم <bdi>Google Analytics</bdi> لقياس الزيارات</footer>
+<script src="/book.js" defer></script>
+<script>
+const L={"loc": "ar-SA-u-ca-gregory-nu-latn", "tags": {"critical": "حرج", "important": "مهم", "gulf": "الخليج"}, "read": "اقرأ ووش تسوي ←", "empty": "ما فيه موجز جديد خلال آخر 4 أيام. تابعني عشان يوصلك أول بأول.", "happened": "وش صار؟", "affected": "مين المتأثر؟", "steps": "وش تسوي الحين؟", "sources": "المصادر", "updated": "نُشر", "old": "هذا الموجز من {d}، والمعلومات ممكن تكون تغيّرت.", "old_link": "شوف آخر الأخبار ←", "missing": "ما لقينا هذا الموجز.", "missing_link": "شوف كل الأخبار ←", "pre": "/news/"};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u)?u:'#';
+const RAW='https://raw.githubusercontent.com/optimu55/mohamedabourafia-site/main/briefs.json?d='+new Date().toISOString().slice(0,13);
+const load=()=>fetch(RAW,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('/briefs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)).catch(()=>null);
+const day=d=>new Date(d+'T12:00:00+03:00');
+const fmt=d=>day(d).toLocaleDateString(L.loc,{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Riyadh'});
+const fresh=d=>Date.now()-day(d).getTime()<=4*864e5;
+const tag=t=>`<span class="tag ${esc(t)}">${esc(L.tags[t]||t)}</span>`;
+
+const m=location.pathname.match(/\/news\/a\/([^/]+)/);
+const id=decodeURIComponent(m?m[1]:(new URLSearchParams(location.search).get('id')||''));
+const lg=document.documentElement.lang, other=lg==='ar'?'/en/news/':'/news/';
+if(id){document.getElementById('sw').href=other+'a/'+encodeURIComponent(id)+'/'}
+load().then(j=>{
+ const art=document.getElementById('art');
+ const b=(j&&Array.isArray(j.briefs)?j.briefs:[]).find(x=>x&&x.id===id&&x[lg]);
+ if(!b){art.innerHTML=`<p class="empty">${esc(L.missing)} <a href="${L.pre}" style="color:var(--amber);font-weight:700">${esc(L.missing_link)}</a></p>`;return}
+ const t=b[lg];
+ document.title=t.title+' | Mohamed Abourafia';
+ const md=document.querySelector('meta[name=description]'); if(md)md.setAttribute('content',t.summary);
+ const cn=document.createElement('link');cn.rel='canonical';cn.href='https://mohamedabourafia.com'+L.pre+'a/'+encodeURIComponent(b.id)+'/';document.head.appendChild(cn);
+ const old=fresh(b.date)?'':`<p class="old">${esc(L.old.replace('{d}',fmt(b.date)))} <a href="${L.pre}">${esc(L.old_link)}</a></p>`;
+ art.innerHTML=`${old}<div class="meta2">${tag(b.tag)}<span>${esc(L.updated)}:</span><time datetime="${esc(b.date)}">${esc(fmt(b.date))}</time></div>
+ <h1>${esc(t.title)}</h1><p class="lead">${esc(t.summary)}</p>
+ <section><h2>${esc(L.happened)}</h2><ul>${(t.happened||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
+ <section><h2>${esc(L.affected)}</h2><p>${esc(t.affected)}</p></section>
+ <section><h2>${esc(L.steps)}</h2><ol class="steps">${(t.steps||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ol></section>
+ <p class="src">${esc(L.sources)}: ${(b.sources||[]).map(s=>`<a href="${esc(safe(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(' · ')}</p>`;
+ try{gtag('event','brief_view',{brief_id:b.id,brief_tag:b.tag})}catch(_){}
+});</script>
+</body>
+</html>
