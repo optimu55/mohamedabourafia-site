@@ -16,7 +16,7 @@ Link-in-bio site for @abourafia.cyberai, hosted on Cloudflare Pages project "moh
 - `news/brief/` and `en/news/brief/` — the page for one brief. Each brief has a stable address `/news/a/<id>/` (and `/en/news/a/<id>/`), served by `_redirects`; `/news/brief/?id=<id>` works too, and the home pages forward `/news/a/...` there if the rewrite isn't active.
 - `briefs.json` — the briefs, read live from raw.githubusercontent.com (so new briefs need only a push, no deploy), with `/briefs.json` as the deployed fallback. Shape: {"updated", "briefs": [{"id": "YYYY-MM-DD-short-slug", "date": "YYYY-MM-DD", "tag": "critical|important|gulf", "ar": {"title","summary","happened":[...],"affected","steps":[...]}, "en": {same}, "sources": [{"name","url"}]}]}. Written by the daily brief task; keep at most 60 briefs; never change an existing id.
 - `_redirects` — Cloudflare Pages rewrite for the brief addresses.
-- `ga.js` — Google Analytics 4, loaded by every page. The Measurement ID is set once at the top (`G-PENDING` = nothing is sent yet).
+- `ga.js` — Google Analytics 4, loaded by every page. The Measurement ID is set once at the top (G-545C18M134, property 'mohamedabourafia.com').
 - `book.js` — any `data-book` link opens Calendly as a popup on the site; when Calendly reports `calendly.event_scheduled`, the visitor goes to the thank-you page. Events: `book_click`, `book_time_selected`. Without JavaScript the link opens Calendly directly.
 - `thanks.js` — sends the GA4 key event `booking_complete` once per real booking (arrival from the popup, or a Calendly redirect carrying `event_type_uuid`/`invitee_uuid`). Direct visits and reloads don't count. Mark `booking_complete` as a key event in GA4 and import it into Google Ads.
 

@@ -1,6 +1,6 @@
 /* Google Analytics 4 for mohamedabourafia.com: set the Measurement ID once here (every page loads this file). */
 (function () {
-  var ID = 'G-PENDING';
+  var ID = 'G-545C18M134';
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   if (ID === 'G-PENDING' || !/^G-[A-Z0-9]{4,}$/.test(ID)) return;   // not configured yet: nothing is sent
