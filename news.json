@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-25T08:05:00+03:00",
- "bottom_line": "الخطر الأكبر اليوم سرقة بيانات الدخول من مزودي الخدمات السحابية: غيّر كلمات المرور المشتركة معهم، وحدّث Movable Type وCatDV فوراً، وابقَ متيقظاً خلال العطلات.",
+ "updated": "2026-12-26T08:10:00+03:00",
+ "bottom_line": "إذا عندك خادم PaperCut مكشوف على الإنترنت افصله الحين لين يوصل التحديث، وحدّث أنظمة Debian و Ubuntu، وراقب صفحات الدفع في موقعك خلال العطلة.",
  "items": [
   {
    "tag": "حرج",
-   "title": "اختراق منصة سحابية لقواعد البيانات يكشف بيانات وكلمات مرور 11 عميلاً عبر ثغرة غير معروفة",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
-  },
-  {
-   "tag": "حرج",
-   "title": "الوكالة الأمريكية للأمن السيبراني تطلب ترقيع ثغرات مستغلة في Movable Type وCatDV قبل 26 ديسمبر",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+   "title": "مهاجمون يستغلون ثغرات بلا تحديث في خوادم PaperCut للطباعة المكشوفة على الإنترنت، والتحديث متوقع 28 ديسمبر",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "مهم",
-   "title": "هجوم فدية يعطل خدمات مدينة أوماها الأمريكية وثلاث ولايات تعلن الطوارئ بعد هجمات على أنظمة البطالة",
-   "source": "The Record",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   "title": "اكتشاف باب خلفي مخفي في حزمة anacron على Debian و Ubuntu يسمح بتشغيل أوامر بصلاحيات root",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
   {
    "tag": "مهم",
-   "title": "اختراق لدى مزود خدمة يعرّض ما يصل إلى 27.57 مليون سجل لعملاء شركة التأمين اليابانية Sompo",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+   "title": "Coinbase: مهاجمون استغلوا خللًا في معالجة الإيداعات وسرقوا من أموال الشركة نحو 80 مليون دولار حسب تقارير",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   },
   {
    "tag": "مهم",
-   "title": "البريد الأمريكي يحتوي هجوماً سيبرانياً، وجهة ابتزاز تدّعي سرقة بيانات حسب رواية المهاجمين",
-   "source": "The Record",
-   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+   "title": "زرع شيفرات لسرقة البطاقات في أكثر من 300 صفحة دفع، منها بوابات ضرائب ومخالفات وخدمات حكومية",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+  },
+  {
+   "tag": "مهم",
+   "title": "عملية دولية بقيادة الإنتربول تضبط 142 مليون دولار وتحدد 5,760 مشتبهًا في جرائم احتيال إلكتروني",
+   "source": "INTERPOL",
+   "url": "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets"
   },
   {
    "tag": "الخليج",
-   "title": "الهيئة الوطنية للأمن السيبراني تحدّث معايير التشفير الوطنية لمواجهة مخاطر الحوسبة الكمية",
-   "source": "Saudi Gazette",
-   "url": "https://saudigazette.com.sa/article/667182/saudi-arabia/saudi-arabia-strengthens-cybersecurity-readiness-against-quantum-computing-and-ai-threats"
+   "title": "مجموعة تجسس مأجورة تستهدف جهات حكومية وطاقة واستثمار في السعودية والإمارات بتصيد متقن لكلمات المرور",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
   }
  ]
 }

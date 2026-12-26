@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-25T22:40:00+03:00",
+ "updated": "2026-12-26T08:10:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-26-papercut-zero-days",
+   "date": "2026-12-26",
+   "tag": "critical",
+   "ar": {
+    "title": "ثغرات مستغلة في خوادم PaperCut للطباعة: افصلها عن الإنترنت الحين",
+    "summary": "شركة PaperCut أكدت أن مهاجمين يستغلون سلسلة ثغرات في خوادم NG و MF المكشوفة على الإنترنت، والتحديث ما نزل بعد ومتوقع 28 ديسمبر.",
+    "happened": [
+     "24 ديسمبر 2026: PaperCut أعلنت عن استغلال موجّه لخوادم NG/MF المكشوفة على الإنترنت، وقالت إن الهجمات تستخدم أدوات ذكاء اصطناعي لربط عدة ثغرات.",
+     "الإصلاح في الإصدارين 26.0.8 و 25.0.15، وموعده 28 ديسمبر الساعة 23:00 بتوقيت UTC.",
+     "ما فيه أرقام CVE أو تفاصيل تقنية منشورة حتى الآن."
+    ],
+    "affected": "الجهات اللي تستخدم PaperCut NG أو MF (الإصدار 26.0.7 و 25.0.14 مؤكد تأثرهم، والإصدار 24 وأقدم ما راح يجيه إصلاح). منتجات Hive و Pocket و Mobility Print و Print Deploy غير متأثرة. الدرس يشمل كل نظام إداري داخلي مكشوف على الإنترنت بدون داعي.",
+    "steps": [
+     "امنع وصول الإنترنت لخادم PaperCut الحين، حتى لو كان عبر reverse proxy.",
+     "دوّر على علامات الاختراق: حسابات مدير أو مستخدمين ما تعرفها، تغيير صلاحيات، إضافات غريبة في مجلد server/lib-ext، أو ملف server.log ناقص أو معدّل.",
+     "حدّث إلى 26.0.8 أو 25.0.15 أول ما ينزل، ولو عندك الإصدار 24 أو أقدم خطط للترقية للإصدار 26.",
+     "لو شكيت في اختراق، أعد بناء الخادم من نسخة احتياطية نظيفة وغيّر كلمات المرور المرتبطة فيه."
+    ]
+   },
+   "en": {
+    "title": "PaperCut print servers under attack before a fix: take them off the internet now",
+    "summary": "PaperCut confirmed attackers are exploiting a chain of flaws in internet-facing NG and MF servers. The fix is not out yet and is due on 28 December.",
+    "happened": [
+     "24 Dec 2026: PaperCut warned of targeted exploitation of internet-facing NG/MF servers, using AI tools to chain several flaws.",
+     "Fixed versions 26.0.8 and 25.0.15 are scheduled for 28 December at 23:00 UTC.",
+     "No CVE numbers or technical details have been published yet."
+    ],
+    "affected": "Organisations running PaperCut NG or MF (26.0.7 and 25.0.14 confirmed affected; version 24 and older will not get a fix). Hive, Pocket, Mobility Print and Print Deploy are not affected. The lesson applies to any internal admin system exposed to the internet without need.",
+    "steps": [
+     "Block internet access to the PaperCut server now, including through any reverse proxy.",
+     "Check for signs of compromise: unknown admin or user accounts, unexpected permission changes, unknown plugins in server/lib-ext, or a missing or edited server.log.",
+     "Update to 26.0.8 or 25.0.15 as soon as it is released; if you run version 24 or older, plan the move to version 26.",
+     "If you suspect compromise, rebuild the server from a clean backup and change related passwords."
+    ]
+   },
+   "sources": [
+    {
+     "name": "PaperCut security bulletin",
+     "url": "https://papercut.com/kb/Main/security-bulletin-dec-2026"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-anacron-backdoor",
+   "date": "2026-12-26",
+   "tag": "important",
+   "ar": {
+    "title": "باب خلفي في حزمة anacron على Debian و Ubuntu: حدّث الحزمة",
+    "summary": "باحث أمني اكتشف كود مخفي في حزمة anacron يسمح بتشغيل برنامج صغير بصلاحيات root، وتم سحب الكود ونشر نسخة مصححة.",
+    "happened": [
+     "24 ديسمبر 2026: باحث أمني بلّغ عن الباب الخلفي في قائمة oss-security أثناء مراجعة حزم Debian.",
+     "الكود دخل الحزمة في تعديل بتاريخ 16 ديسمبر 2025 بحجة إصلاح خلل، وكان يخفي أثره من السجلات.",
+     "Debian سحبت التعديل في الإصدار 2.3-53.1، والجهة اللي وراه وهل استُخدم فعلًا ما زالت غير معروفة."
+    ],
+    "affected": "أنظمة Debian و Ubuntu اللي فيها anacron من الإصدار 2.3-46 إلى 2.3-53 (منها Ubuntu 26.10). الاستغلال يحتاج وصول محلي للجهاز. الدرس يشمل كل من يعتمد على حزم مفتوحة المصدر بدون مراجعة.",
+    "steps": [
+     "حدّث anacron إلى 2.3-53.1 أو أحدث عبر مدير الحزم.",
+     "راجع الأجهزة المشتركة أو الخوادم اللي يدخلها أكثر من مستخدم أولًا، لأن الاستغلال محلي.",
+     "افحص مجلد /tmp والعمليات اللي تشتغل بصلاحية root على الأجهزة اللي كانت على الإصدارات المتأثرة.",
+     "للشركات: تابع تنبيهات Debian و Ubuntu الأمنية، وحدد مين يراجع تحديثات الحزم الحساسة قبل نشرها."
+    ]
+   },
+   "en": {
+    "title": "Backdoor found in the anacron package on Debian and Ubuntu: update it",
+    "summary": "A researcher found hidden code in the anacron package that lets a small program run as root. The code has been removed and a fixed version released.",
+    "happened": [
+     "24 Dec 2026: a security researcher reported the backdoor on the oss-security list during an audit of Debian packages.",
+     "The code entered the package in a change dated 16 Dec 2025, presented as a bug fix, and hid its traces from logs.",
+     "Debian reverted the change in version 2.3-53.1. Who was behind it, and whether it was used, is still unknown."
+    ],
+    "affected": "Debian and Ubuntu systems with anacron 2.3-46 to 2.3-53 (including Ubuntu 26.10). Exploitation needs local access to the machine. The lesson applies to anyone relying on open-source packages without review.",
+    "steps": [
+     "Update anacron to 2.3-53.1 or later through your package manager.",
+     "Start with shared machines and multi-user servers, since the attack is local.",
+     "On systems that ran affected versions, check /tmp and processes running as root for anything unusual.",
+     "Companies: follow Debian and Ubuntu security notices and assign someone to review updates to sensitive packages before rollout."
+    ]
+   },
+   "sources": [
+    {
+     "name": "oss-security (Debian)",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/20"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-payment-page-skimmers",
+   "date": "2026-12-26",
+   "tag": "important",
+   "ar": {
+    "title": "كود سرقة بطاقات في أكثر من 300 صفحة دفع: راجع صفحات الدفع في موقعك",
+    "summary": "باحثون رصدوا حملة تزرع سطرًا واحدًا في صفحات الدفع يسحب كود سرقة البطاقات بطريقة تتجاوز أدوات الحماية المعتادة.",
+    "happened": [
+     "24 ديسمبر 2026: تقرير عن حملة اسمها PartyLine طالت أكثر من 300 صفحة دفع في 8 دول.",
+     "الصفحات تشمل دفع المخالفات والفواتير وضرائب العقار وبوابات خدمات حكومية ومتاجر.",
+     "تم رصد أكثر من 1.69 مليون طلب لتحميل الكود بين 10 نوفمبر و 18 ديسمبر، والنشاط مستمر."
+    ],
+    "affected": "أصحاب المواقع اللي فيها صفحات دفع، خصوصًا اللي تعتمد على مكتبات أو نماذج دفع من طرف ثالث، وعملاؤهم. الدرس يشمل كل متجر إلكتروني وأي جهة حكومية تستقبل مدفوعات عبر الويب.",
+    "steps": [
+     "للأفراد: راقب كشف حسابك وفعّل تنبيهات العمليات، واستخدم بطاقة افتراضية أو محفظة رقمية للدفع أونلاين.",
+     "للشركات: راجع كل سكربت يتحمل في صفحة الدفع وابحث عن أسطر مضافة ما تعرفها.",
+     "راقب أي اتصال WebRTC من صفحة الدفع، لأن صفحة الدفع ما لها داعي تفتح هذا النوع من الاتصال.",
+     "ثبّت إصدارات المكتبات وتحقق منها، وضيّق سياسة CSP ولا تسمح بتشغيل كود ديناميكي بدون حاجة."
+    ]
+   },
+   "en": {
+    "title": "Card-stealing code on 300+ payment pages: check your checkout pages",
+    "summary": "Researchers found a campaign that plants one line on payment pages to pull in card-stealing code in a way that slips past usual web defences.",
+    "happened": [
+     "24 Dec 2026: a report described a campaign called PartyLine on more than 300 payment pages across eight countries.",
+     "Affected pages include parking fines, utilities, property tax, government service portals and retailers.",
+     "Over 1.69 million loader requests were counted between 10 Nov and 18 Dec, and activity continues."
+    ],
+    "affected": "Website owners with payment pages, especially those using third-party libraries or checkout forms, and their customers. The lesson applies to every online shop and any public body taking payments on the web.",
+    "steps": [
+     "Individuals: watch your statements, turn on transaction alerts, and use a virtual card or digital wallet online.",
+     "Companies: review every script loaded on your payment page and look for added lines you do not recognise.",
+     "Monitor for WebRTC connections from checkout pages; a payment page has no reason to open one.",
+     "Pin and verify library versions, tighten your Content Security Policy, and block dynamic code execution where not needed."
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-25-scylla-cloud-breach",
    "date": "2026-12-25",

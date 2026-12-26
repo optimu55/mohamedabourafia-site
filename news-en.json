@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-25T08:05:00+03:00",
- "bottom_line": "Stolen credentials at cloud providers are today's main risk: rotate passwords shared with service providers, patch Movable Type and CatDV now, and stay alert over the holidays.",
+ "updated": "2026-12-26T08:10:00+03:00",
+ "bottom_line": "Take internet-facing PaperCut servers offline until the 28 December fix, update Debian and Ubuntu systems, and watch your payment pages for injected code over the holidays.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Cloud database platform breach exposes data and passwords of 11 customers after a zero-day intrusion",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
-  },
-  {
-   "tag": "Critical",
-   "title": "US cyber agency orders fixes by 26 Dec for actively exploited flaws in Movable Type and Quantum CatDV",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+   "title": "Attackers exploit unpatched flaws in internet-facing PaperCut print servers; fix due 28 December",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "Important",
-   "title": "Ransomware disrupts Omaha city services as three US states declare emergencies over attacks on unemployment systems",
-   "source": "The Record",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   "title": "Hidden backdoor found in the anacron package on Debian and Ubuntu lets code run as root",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
   {
    "tag": "Important",
-   "title": "Vendor breach puts up to 27.57 million records of Japanese insurer Sompo's customers at risk",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+   "title": "Coinbase says attackers abused a deposit-processing bug to take corporate funds, reportedly about $80 million",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   },
   {
    "tag": "Important",
-   "title": "US Postal Service contains a cyberattack; an extortion group claims data theft, according to the attackers",
-   "source": "The Record",
-   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+   "title": "Card-stealing code planted on 300+ payment pages, including tax, fines and government service portals",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+  },
+  {
+   "tag": "Important",
+   "title": "INTERPOL-led operation seizes $142 million and identifies 5,760 suspects in online fraud cases",
+   "source": "INTERPOL",
+   "url": "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets"
   },
   {
    "tag": "Gulf",
-   "title": "Saudi National Cybersecurity Authority updates national encryption standards to prepare for quantum computing risks",
-   "source": "Saudi Gazette",
-   "url": "https://saudigazette.com.sa/article/667182/saudi-arabia/saudi-arabia-strengthens-cybersecurity-readiness-against-quantum-computing-and-ai-threats"
+   "title": "Hack-for-hire group targets Saudi and UAE government, energy and investment bodies with tailored password phishing",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
   }
  ]
 }
