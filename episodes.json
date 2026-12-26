@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:40:00+03:00",
+ "updated": "2026-12-26T20:20:00+03:00",
  "note": "Episodes oldest first. Arabic: t/d/k, English: te/de/ke. A card shows only with its own post link (u: instagram.com/reel/... or /p/...), on both / and /en/. Never a profile link.",
  "episodes": [
   {
@@ -113,6 +113,16 @@
    "de": "After MGM's hotels: a ransomware attack that stopped the British retailer's online orders for 46 days.",
    "ke": "True story",
    "u": "https://www.instagram.com/reel/DhVoY_Cz4Vp/"
+  },
+  {
+   "n": "12",
+   "t": "ما اخترقوا البنك… اخترقوا رموز التحقق",
+   "d": "بنوك آسيا: 10 ملايين دولار طلعت عبر رموز التحقق والموافقات… و3 خطوات تحميك.",
+   "k": "ريل",
+   "te": "They didn't hack the bank… they hacked the one-time codes",
+   "de": "Asia's banks: $10 million moved out through one-time codes and approvals, plus 3 steps to protect you.",
+   "ke": "Reel",
+   "u": "https://www.instagram.com/p/Dha3OrsRhQu/"
   }
  ]
 }
