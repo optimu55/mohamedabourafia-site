@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-26T08:10:00+03:00",
+ "updated": "2026-12-27T08:25:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-27-adoptium-temurin-ci",
+   "date": "2026-12-27",
+   "tag": "important",
+   "ar": {
+    "title": "تسريب في خط بناء جافا Temurin لدى Adoptium: تحقّق من تنزيلات 24 ديسمبر",
+    "summary": "في 24 ديسمبر سرّبت حسابات آلية في خط بناء Eclipse Adoptium أسرار الإصدار وعدّلت لدقائق قائمة تنزيل لجافا Temurin. غيّرت Adoptium الأسرار وتقول إنها ما لقت حتى الآن أي تلاعب بملفات الإصدارات.",
+    "happened": [
+     "24 ديسمبر: حسابان آليان تابعان لـAdoptium أضافا تعديلات طبعت أسرار الإصدار في سجلات البناء العامة، حسب باحثين تابعوا النشاط.",
+     "24 ديسمبر: أُعيد توقيع قائمة تنزيل Temurin 17 (لينكس x64) ووُجّهت لموقع خارجي قرابة أربع دقائق، فغيّرت Adoptium الأسرار المتأثرة وأوقفت واجهتها البرمجية.",
+     "25 ديسمبر: أعادت Adoptium تشغيل الواجهة وقالت إن فحوصاتها حتى الآن ما أظهرت أي تلاعب بملفات الإصدار، والتحقيق مستمر."
+    ],
+    "affected": "المطورون والشركات اللي تنزّل جافا Temurin مباشرة أو عبر خطوط CI/CD أو واجهة Adoptium أو مستودعات الحزم أو صور Docker. والدرس لكل من يشغّل خطوط بناء: الحسابات الآلية وأسرار CI هدف أول للمهاجمين.",
+    "steps": [
+     "تحقّق من أي تنزيل Temurin بتاريخ 24 ديسمبر بمقارنة بصمة SHA-256 والتوقيع المنشور قبل استخدامه.",
+     "خلّ فحص توقيع الحزم شغّال (gpgcheck في dnf/yum، والتحقق من التوقيع في setup-java).",
+     "ثبّت صور الحاويات على بصمات من قبل 24 ديسمبر، وانتقل من صور adoptopenjdk القديمة.",
+     "احجب النطاق dnslog.cn وابحث عنه في سجلات DNS والبروكسي من 24 ديسمبر.",
+     "في خطوطك أنت: قلّل صلاحيات رموز الحسابات الآلية وراقب أي خطوة تطبع أسرارًا مشفّرة في السجلات."
+    ]
+   },
+   "en": {
+    "title": "Java builder Adoptium hit by a CI leak: verify Temurin downloads from 24 December",
+    "summary": "On 24 December, bot accounts in Eclipse Adoptium's build pipeline leaked release secrets and briefly altered a Temurin download listing. Adoptium rotated its secrets and says it has found no tampering with release files so far.",
+    "happened": [
+     "24 Dec: two Adoptium bot accounts pushed changes that printed release secrets into public build logs, according to researchers who tracked the activity.",
+     "24 Dec: a download listing for Temurin 17 (Linux x64) was re-signed and pointed to an outside host for about four minutes; Adoptium rotated the affected secrets and took its API offline.",
+     "25 Dec: Adoptium brought the API back and said its checks so far show no evidence of tampering with Temurin release files; the investigation continues."
+    ],
+    "affected": "Developers and companies that download Eclipse Temurin Java builds directly or through CI/CD pipelines, the Adoptium API, its package repositories or Docker images. The lesson for anyone running build pipelines: bot accounts and CI secrets are a prime target.",
+    "steps": [
+     "Check any Temurin download from 24 December against its published SHA-256 checksum and signature before using it.",
+     "Keep package signature checks switched on (gpgcheck for dnf/yum, signature verification in setup-java).",
+     "Pin container images to digests from before 24 December and move off the old adoptopenjdk images.",
+     "Block the dnslog.cn domain and search your DNS and proxy logs for it from 24 December.",
+     "In your own pipelines, limit bot token permissions and watch for steps that print encoded secrets into logs."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Eclipse Adoptium (24 Dec statement)",
+     "url": "https://x.com/adoptium/status/2136177602809225510"
+    },
+    {
+     "name": "Eclipse Adoptium (25 Dec update)",
+     "url": "https://x.com/adoptium/status/2136389083517567181"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-nexi-card-data",
+   "date": "2026-12-27",
+   "tag": "important",
+   "ar": {
+    "title": "سرقة بيانات بطاقات من شركة المدفوعات Nexi: راجع كشف بطاقتك",
+    "summary": "أكدت مجموعة المدفوعات الإيطالية Nexi أن مهاجمين سرقوا بيانات بطاقات ومعاملات، منها رمز CVV في حالات محدودة. وتقول Nexi إن الحادثة شملت نحو 42 ألف معاملة وإنها أبلغت العملاء وشبكات البطاقات وهيئة حماية البيانات الإيطالية.",
+    "happened": [
+     "10 ديسمبر: رصدت Nexi دخولًا غير مصرّح به إلى أحد أنظمتها.",
+     "21 ديسمبر: أعلنت Nexi سرقة بيانات معاملات وبطاقات، ومعها رمز CVV وبيانات تواصل في عدد أقل من الحالات.",
+     "25 ديسمبر: قالت Nexi إن الحادثة شملت نحو 42 ألف معاملة وإنها أبلغت العملاء المتأثرين وشبكات البطاقات."
+    ],
+    "affected": "حاملو البطاقات اللي مرّت مدفوعاتهم عبر Nexi، وأغلبهم في إيطاليا، إضافة إلى البنوك المُصدِرة والتجار. والدرس لكل شركات الدفع والتجارة الإلكترونية: بيانات البطاقات أثناء المعالجة تحتاج نفس حماية البيانات المخزّنة.",
+    "steps": [
+     "للأفراد: راجع كشف بطاقتك الحين وبلّغ بنكك عن أي عملية ما تعرفها.",
+     "للأفراد: لا توافق على طلب دفع في التطبيق أو برسالة ما بدأته أنت، وتجاهل أي رسالة باسم Nexi تطلب بيانات البطاقة أو الرموز.",
+     "اطلب بطاقة جديدة من بنكك إذا وصلك إشعار أو لاحظت حركة مشبوهة.",
+     "للبنوك والتجار: شدّد قواعد كشف الاحتيال للدفع بدون حضور البطاقة وفعّل التحقق القوي للعميل."
+    ]
+   },
+   "en": {
+    "title": "Card data stolen at payments firm Nexi: check your card statements",
+    "summary": "Italian payments group Nexi confirmed attackers stole card and transaction data, including the CVV security code in a limited number of cases. Nexi says about 42,000 transactions were affected and it has informed customers, card networks and Italy's data protection authority.",
+    "happened": [
+     "10 Dec: Nexi detected unauthorised access to one of its systems.",
+     "21 Dec: Nexi disclosed that payment transaction and card data were taken, with CVV codes and contact details in a smaller number of cases.",
+     "25 Dec: Nexi said the incident covered about 42,000 transactions and that affected customers and card networks had been informed."
+    ],
+    "affected": "Cardholders whose payments passed through Nexi, mostly in Italy, plus card issuers and merchants. The lesson for every payments and e-commerce firm: card data moving through processing systems needs the same protection as stored data.",
+    "steps": [
+     "Individuals: check your card statements now and report any payment you don't recognise to your bank.",
+     "Individuals: don't approve app or text payment requests you didn't start, and ignore messages in Nexi's name asking for card details or codes.",
+     "Ask your bank for a new card if you were notified or see suspicious activity.",
+     "Issuers and merchants: tighten fraud rules for card-not-present payments and enforce strong customer authentication."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Reuters (via Business Recorder)",
+     "url": "https://www.brecorder.com/news/40455315"
+    },
+    {
+     "name": "SoldiOnline (ANSA)",
+     "url": "https://www.soldionline.it/notizie/azioni-italia/nexi-chiarisce-sul-cyber-incidente-coinvolte-42mila-transazioni"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-uae-cyber-alert",
+   "date": "2026-12-27",
+   "tag": "gulf",
+   "ar": {
+    "title": "الإمارات ترفع التأهب السيبراني: القطاعات الحيوية تكثّف المراقبة وتبلّغ فورًا",
+    "summary": "طلب مجلس الأمن السيبراني الإماراتي من الجهات الحكومية والخاصة رفع جاهزيتها تحسبًا لهجمات على القطاعات الحيوية، مع تفعيل خطط الاستجابة للحوادث والإبلاغ الفوري عن أي هجوم أو نشاط مشبوه.",
+    "happened": [
+     "25 ديسمبر: دعا مجلس الأمن السيبراني عبر وكالة أنباء الإمارات (وام) الجهات الحكومية والخاصة إلى رفع الجاهزية.",
+     "القطاعات المذكورة: الحكومة والطاقة والتعليم والمالية والصحة والاتصالات والنقل.",
+     "ما حدّد المجلس تهديدًا بعينه، والتحذير يأتي بعد سنة شهدت موجات هجمات كبيرة على البنية التحتية في الإمارات، منها خلال سباق جائزة أبوظبي الكبرى."
+    ],
+    "affected": "الجهات الحكومية والخاصة في القطاعات الحيوية بالإمارات. والدرس للجهات في السعودية وباقي الخليج: فترات العطل وقت مفضّل للمهاجمين، فلا تخفّف الجاهزية.",
+    "steps": [
+     "فعّل خطة الاستجابة للحوادث واختبرها الحين، وتأكد من أرقام المناوبين خلال العطلة.",
+     "كثّف مراقبة الأنظمة المكشوفة على الإنترنت والوصول عن بُعد وحسابات المدراء.",
+     "بلّغ فورًا عن أي هجوم أو نشاط مشبوه عبر القنوات الرسمية المعتمدة.",
+     "رقّع الأنظمة المكشوفة أولًا، وابدأ بأي ثغرة معروف إنها مستغلة."
+    ]
+   },
+   "en": {
+    "title": "UAE raises cyber alert: critical sectors told to step up monitoring and report attacks fast",
+    "summary": "The UAE Cyber Security Council asked government and private organisations to raise their readiness for possible attacks on vital sectors. It wants incident response plans activated and any attack or suspicious activity reported immediately.",
+    "happened": [
+     "25 Dec: the UAE Cyber Security Council, through the state news agency WAM, called on public and private entities to raise their cyber readiness.",
+     "Sectors named: government, energy, education, finance, health, telecoms and transport.",
+     "The council named no specific threat; the warning follows a year of large attack waves on UAE infrastructure, including during the Abu Dhabi Grand Prix."
+    ],
+    "affected": "Government and private organisations in the UAE's critical sectors. The lesson for Saudi and other GCC organisations: holiday periods are a favoured window for attackers, so don't let readiness drop.",
+    "steps": [
+     "Activate and test your incident response plan now, and confirm on-call contacts over the holiday.",
+     "Step up monitoring of internet-facing systems, remote access and admin accounts.",
+     "Report any attack or suspicious activity at once through the official national channels.",
+     "Patch exposed systems first, starting with anything known to be exploited."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Khaleej Times (WAM)",
+     "url": "https://www.khaleejtimes.com/uae/uae-asks-govt-private-entities-enhance-response-cyber-threats"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/government/uae-urges-government-and-private-entities-to-be-on-high-alert-against-cyberattacks-1.500796438"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/"
+    }
+   ]
+  },
   {
    "id": "2026-12-26-papercut-zero-days",
    "date": "2026-12-26",

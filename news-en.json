@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-26T08:10:00+03:00",
- "bottom_line": "Take internet-facing PaperCut servers offline until the 28 December fix, update Debian and Ubuntu systems, and watch your payment pages for injected code over the holidays.",
+ "updated": "2026-12-27T08:25:00+03:00",
+ "bottom_line": "Attackers kept working through the holiday: keep PaperCut servers off the internet until the 28 December fix, verify Temurin Java downloads, and review what your vendors can reach.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Attackers exploit unpatched flaws in internet-facing PaperCut print servers; fix due 28 December",
+   "title": "Attackers still exploiting unpatched flaws in internet-facing PaperCut print servers; fix expected 28 December",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "Important",
-   "title": "Hidden backdoor found in the anacron package on Debian and Ubuntu lets code run as root",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   "title": "Adoptium's Temurin Java build pipeline leaked release secrets and briefly altered a download listing; no tampered releases found so far",
+   "source": "Eclipse Adoptium",
+   "url": "https://x.com/adoptium/status/2136389083517567181"
   },
   {
    "tag": "Important",
-   "title": "Coinbase says attackers abused a deposit-processing bug to take corporate funds, reportedly about $80 million",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   "title": "Italian payments firm Nexi confirms theft of card and transaction data, including CVV codes in a limited number of cases",
+   "source": "Reuters",
+   "url": "https://www.brecorder.com/news/40455315"
   },
   {
    "tag": "Important",
-   "title": "Card-stealing code planted on 300+ payment pages, including tax, fines and government service portals",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+   "title": "Attack knocks out Orlando Health systems and phones; the hospital group says the attacker used an AI-enabled hacking tool",
+   "source": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
   },
   {
    "tag": "Important",
-   "title": "INTERPOL-led operation seizes $142 million and identifies 5,760 suspects in online fraud cases",
-   "source": "INTERPOL",
-   "url": "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets"
+   "title": "KFC Japan investigates a breach at a vendor's analytics service that may affect up to 17.45 million app members",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
   },
   {
    "tag": "Gulf",
-   "title": "Hack-for-hire group targets Saudi and UAE government, energy and investment bodies with tailored password phishing",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+   "title": "UAE Cyber Security Council tells public and private bodies to raise readiness and report any attack immediately",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/uae/uae-asks-govt-private-entities-enhance-response-cyber-threats"
   }
  ]
 }

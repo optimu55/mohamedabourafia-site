@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-26T08:10:00+03:00",
- "bottom_line": "إذا عندك خادم PaperCut مكشوف على الإنترنت افصله الحين لين يوصل التحديث، وحدّث أنظمة Debian و Ubuntu، وراقب صفحات الدفع في موقعك خلال العطلة.",
+ "updated": "2026-12-27T08:25:00+03:00",
+ "bottom_line": "عطلة هادئة لكن المهاجمين شغّالين: أبقِ خوادم PaperCut بعيدة عن الإنترنت لين إصلاح 28 ديسمبر، وتحقّق من تنزيلات جافا Temurin، وراجع وش يوصل له المورّدين من بياناتك.",
  "items": [
   {
    "tag": "حرج",
-   "title": "مهاجمون يستغلون ثغرات بلا تحديث في خوادم PaperCut للطباعة المكشوفة على الإنترنت، والتحديث متوقع 28 ديسمبر",
+   "title": "مهاجمون يستغلون ثغرات غير مرقّعة في خوادم الطباعة PaperCut المكشوفة على الإنترنت، والإصلاح متوقع 28 ديسمبر",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "مهم",
-   "title": "اكتشاف باب خلفي مخفي في حزمة anacron على Debian و Ubuntu يسمح بتشغيل أوامر بصلاحيات root",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   "title": "تسريب أسرار في خط بناء جافا Temurin لدى Adoptium وتعديل قائمة تنزيل لدقائق، ولا دليل حتى الآن على تلاعب بالإصدارات",
+   "source": "Eclipse Adoptium",
+   "url": "https://x.com/adoptium/status/2136389083517567181"
   },
   {
    "tag": "مهم",
-   "title": "Coinbase: مهاجمون استغلوا خللًا في معالجة الإيداعات وسرقوا من أموال الشركة نحو 80 مليون دولار حسب تقارير",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   "title": "سرقة بيانات بطاقات ومعاملات من شركة المدفوعات الإيطالية Nexi، ومعها رمز CVV في حالات محدودة",
+   "source": "Reuters",
+   "url": "https://www.brecorder.com/news/40455315"
   },
   {
    "tag": "مهم",
-   "title": "زرع شيفرات لسرقة البطاقات في أكثر من 300 صفحة دفع، منها بوابات ضرائب ومخالفات وخدمات حكومية",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+   "title": "هجوم يعطّل أنظمة وهواتف مستشفيات Orlando Health، والمستشفى يقول إن المهاجم استخدم أداة اختراق بالذكاء الاصطناعي",
+   "source": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
   },
   {
    "tag": "مهم",
-   "title": "عملية دولية بقيادة الإنتربول تضبط 142 مليون دولار وتحدد 5,760 مشتبهًا في جرائم احتيال إلكتروني",
-   "source": "INTERPOL",
-   "url": "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets"
+   "title": "KFC اليابان تحقق في اختراق خدمة تحليل بيانات لدى مورّد قد يطال حتى 17.45 مليون عضو في التطبيق",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
   },
   {
    "tag": "الخليج",
-   "title": "مجموعة تجسس مأجورة تستهدف جهات حكومية وطاقة واستثمار في السعودية والإمارات بتصيد متقن لكلمات المرور",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+   "title": "مجلس الأمن السيبراني الإماراتي يطلب من الجهات الحكومية والخاصة رفع الجاهزية والإبلاغ الفوري عن أي هجوم",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/uae/uae-asks-govt-private-entities-enhance-response-cyber-threats"
   }
  ]
 }
