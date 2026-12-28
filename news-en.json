@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-27T08:25:00+03:00",
- "bottom_line": "Attackers kept working through the holiday: keep PaperCut servers off the internet until the 28 December fix, verify Temurin Java downloads, and review what your vendors can reach.",
+ "updated": "2026-12-28T08:30:00+03:00",
+ "bottom_line": "A confirmed breach at learning platform Blackboard and a run of incidents at Indian banks lead the day; if you run PaperCut, cut its internet exposure now and patch as soon as tonight's fix lands.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Attackers still exploiting unpatched flaws in internet-facing PaperCut print servers; fix expected 28 December",
+   "title": "Blackboard's learning platform is offline worldwide after the company confirmed unauthorised access to its systems",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+  },
+  {
+   "tag": "Critical",
+   "title": "Attackers are exploiting PaperCut print-server zero-days; the fixed versions are due tonight",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "Important",
-   "title": "Adoptium's Temurin Java build pipeline leaked release secrets and briefly altered a download listing; no tampered releases found so far",
-   "source": "Eclipse Adoptium",
-   "url": "https://x.com/adoptium/status/2136389083517567181"
+   "title": "Run of cyber incidents at Indian banks: Axis Bank discloses one and Saraswat Bank pauses digital banking",
+   "source": "Elets BFSI",
+   "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
   },
   {
    "tag": "Important",
-   "title": "Italian payments firm Nexi confirms theft of card and transaction data, including CVV codes in a limited number of cases",
-   "source": "Reuters",
-   "url": "https://www.brecorder.com/news/40455315"
+   "title": "Coinbase confirms attackers abused a deposit-processing bug on Christmas Day; it says customer funds are safe",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
   },
   {
    "tag": "Important",
-   "title": "Attack knocks out Orlando Health systems and phones; the hospital group says the attacker used an AI-enabled hacking tool",
-   "source": "Spectrum News",
-   "url": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
+   "title": "Vodafone UK breach exposed bank details of fewer than 25,000 customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
   },
   {
    "tag": "Important",
-   "title": "KFC Japan investigates a breach at a vendor's analytics service that may affect up to 17.45 million app members",
-   "source": "Security Affairs",
-   "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
-  },
-  {
-   "tag": "Gulf",
-   "title": "UAE Cyber Security Council tells public and private bodies to raise readiness and report any attack immediately",
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/uae/uae-asks-govt-private-entities-enhance-response-cyber-threats"
+   "title": "Hackers reached Samsung Electronics systems using a security certificate stolen from a supplier, Reuters reports",
+   "source": "Reuters (via The Daily Star)",
+   "url": "https://www.thedailystar.net/news/technology/news/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-4371576"
   }
  ]
 }

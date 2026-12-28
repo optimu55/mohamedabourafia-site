@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-27T08:25:00+03:00",
+ "updated": "2026-12-28T08:30:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-28-blackboard-lms-breach",
+   "date": "2026-12-28",
+   "tag": "critical",
+   "ar": {
+    "title": "اختراق مؤكد لمنصة Blackboard التعليمية: وش تسوي الجامعات قبل الرجوع للمنصة",
+    "summary": "أوقفت Blackboard منصتها التعليمية حول العالم في 26 ديسمبر، وفي 27 ديسمبر أكدت وجود دخول غير مصرّح به لأنظمتها. الاستعادة جارية على مراحل، وما أكدت الشركة حتى الآن إن كانت بيانات سُرقت.",
+    "happened": [
+     "26 ديسمبر: أوقفت Blackboard منصة التعلّم (LMS) احتياطًا وقالت إنها تحقق في حادث أمني.",
+     "27 ديسمبر: أكدت الشركة دخولًا غير مصرّح به، وقالت إن المتأثرين «مجموعة محدودة» من العملاء وبتتواصل معهم مباشرة.",
+     "27 ديسمبر: قالت إن أغلب العملاء يرجعون خلال 24 إلى 36 ساعة من بدء الاستعادة، وبعضهم لازم يغيّر إعداداته قبل الرجوع."
+    ],
+    "affected": "الجامعات والجهات التعليمية اللي تستخدم Blackboard (أكثر من 980 جهة في أكثر من 70 دولة)، ومنها جامعات في بلجيكا وهونغ كونغ تأثرت قبل اختبارات يناير. والدرس لكل جهة تعتمد على منصة سحابية واحدة لخدمة أساسية.",
+    "steps": [
+     "الجهات: لا ترجع للمنصة إلا بعد تطبيق تعليمات Blackboard المباشرة لك، خصوصًا أي تغيير في الإعدادات.",
+     "راجع سجلات الدخول الموحّد (SSO) والتكاملات مع المنصة من 20 ديسمبر وفيما بعد، وأي حساب إداري جديد أو نشاط غريب.",
+     "جهّز بديل مؤقت للمحاضرات والاختبارات (بريد رسمي، منصة احتياطية) وبلّغ الطلاب بالخطة.",
+     "الطلاب والموظفين: تجاهل أي رابط يطلب تغيير كلمة المرور باسم Blackboard، وغيّر كلمة المرور من الموقع الرسمي لجامعتك فقط إذا طُلب منك."
+    ]
+   },
+   "en": {
+    "title": "Blackboard confirms a breach: what universities should do before reconnecting",
+    "summary": "Blackboard took its learning platform offline worldwide on 26 December and on 27 December confirmed unauthorised access to its systems. Restoration is under way in stages, and the company has not yet said whether data was stolen.",
+    "happened": [
+     "26 Dec: Blackboard took its LMS offline as a precaution while it investigated a security incident.",
+     "27 Dec: the company confirmed unauthorised access, said an \"isolated subset\" of customers was impacted and that it would contact them directly.",
+     "27 Dec: it said most customers should be back within 24 to 36 hours of restoration starting, and some must change their configuration before reconnecting."
+    ],
+    "affected": "Universities and schools using Blackboard (more than 980 institutions in over 70 countries), including universities in Belgium and Hong Kong hit just before January exams. The lesson applies to any organisation that relies on a single cloud platform for a core service.",
+    "steps": [
+     "Institutions: reconnect only after applying Blackboard's direct instructions to you, especially any configuration change.",
+     "Review single sign-on (SSO) and integration logs from 20 December onward for new admin accounts or unusual activity.",
+     "Prepare a temporary fallback for lectures and exams (official email, a backup platform) and tell students the plan.",
+     "Students and staff: ignore any link asking you to change your password in Blackboard's name; change it only through your university's official site if asked."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Blackboard incident report (relayed by NDUS CTS status page)",
+     "url": "https://status.ndus.edu/notices/btihdloopaffzivc-blackboard-lms-service-interruption-global-incident-report-for-blackboard-inc"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+    },
+    {
+     "name": "Escudo Digital",
+     "url": "https://www.escudodigital.com/en/cybersecurity/students-worldwide-lose-access-to-course-materials-and-exams-following-blackboard-cyberattack.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-india-bank-incidents",
+   "date": "2026-12-28",
+   "tag": "important",
+   "ar": {
+    "title": "حوادث سيبرانية متتالية في بنوك هندية: وش تراجع البنوك و وش يسوي العميل",
+    "summary": "في 27 ديسمبر أفصح بنك Axis عن حادث سيبراني، وأوقف بنك Saraswat خدماته الرقمية احتياطًا، بعد حوادث في Bank of India وBank of Maharashtra خلال ديسمبر. ما فيه حتى الآن ربط مؤكد بينها.",
+    "happened": [
+     "14 إلى 17 ديسمبر: حسب تقارير، سُحب قرابة 92.5 كرور روبية عبر 1,113 عملية غير مصرّح بها من حسابات شركات في Bank of Maharashtra.",
+     "24 ديسمبر: أوقف Bank of India التحويلات وإضافة المستفيدين في قنوات رقمية بعد محاولة اختراق، مع اشتباه بتسرّب بيانات دخول بعض العملاء.",
+     "27 ديسمبر: أفصح Axis عن حادث وقال إن التقييم الأولي ما أظهر أثر على عملياته، وأوقف Saraswat تطبيقه وموقعه احتياطًا وقال إن حسابات العملاء ما تأثرت."
+    ],
+    "affected": "القطاع البنكي في الهند وعملاء البنوك المذكورة. والدرس لكل بنك ومؤسسة مالية في الخليج: المهاجمين يستهدفون مسارات اعتماد الدفعات ورموز التحقق واتصالات الأطراف الثالثة.",
+    "steps": [
+     "البنوك: راجع صلاحيات اعتماد الدفعات (المُدخل والمعتمِد) وأي تغيير غير معتاد في حدود التحويل أو المستفيدين.",
+     "راقب اتصالات الأطراف الثالثة والبوابات المرتبطة بالمدفوعات، وحدّث الثغرات المستغلة المعروفة أولًا.",
+     "فعّل تنبيه فوري لأي دفعات كبيرة متتالية لحسابات جديدة، خصوصًا خارج أوقات العمل والعطل.",
+     "العملاء: استخدم تطبيق البنك وموقعه الرسميين فقط، ولا تعطي رمز التحقق (OTP) لأي أحد حتى لو قال إنه من البنك."
+    ]
+   },
+   "en": {
+    "title": "Run of cyber incidents at Indian banks: what banks should check and customers should do",
+    "summary": "On 27 December Axis Bank disclosed a cyber incident and Saraswat Bank paused its digital services as a precaution, following incidents at Bank of India and Bank of Maharashtra earlier in December. No link between them has been confirmed.",
+    "happened": [
+     "14–17 Dec: about ₹92.5 crore was reportedly moved through 1,113 unauthorised transactions from corporate accounts at Bank of Maharashtra.",
+     "24 Dec: Bank of India halted fund transfers and new beneficiaries on several digital channels after an attempted breach, with some customer credentials suspected to be compromised.",
+     "27 Dec: Axis Bank disclosed an incident and said its preliminary review found no impact on operations; Saraswat Bank paused its app and website and said no customer account was affected."
+    ],
+    "affected": "India's banking sector and customers of the named banks. The lesson applies to banks and financial firms in the Gulf too: attackers are going after payment-approval flows, one-time codes and third-party connections.",
+    "steps": [
+     "Banks: review payment-approval (maker-checker) rights and any unusual change to transfer limits or beneficiaries.",
+     "Monitor third-party and payment-gateway connections, and patch known exploited flaws first.",
+     "Alert instantly on bursts of large payments to new accounts, especially outside working hours and on holidays.",
+     "Customers: use only your bank's official app and website, and never share a one-time code (OTP) with anyone, even someone claiming to be the bank."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
+    },
+    {
+     "name": "Upstox News",
+     "url": "https://upstox.com/news/business-news/latest-updates/saraswat-bank-suspends-digital-banking-services-after-cyber-incident-axis-bank-also-report-breach/article-205657/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-vodafone-uk-bank-details",
+   "date": "2026-12-28",
+   "tag": "important",
+   "ar": {
+    "title": "اختراق لدى Vodafone في بريطانيا كشف بيانات بنكية: راقب حسابك واحذر الاتصالات",
+    "summary": "اكتشفت Vodafone في 22 ديسمبر دخولًا غير مصرّح به لأنظمتها، وتقول إن المتأثرين أقل من 25 ألف عميل في بريطانيا. شملت البيانات أرقام حسابات بنكية وتفاصيل بطاقات جزئية، بدون كلمات مرور أو أرقام سرية.",
+    "happened": [
+     "22 ديسمبر: اكتشفت Vodafone الدخول غير المصرّح به وفصلت الأنظمة المتأثرة.",
+     "حسب إشعار أُرسل للعملاء: كُشفت بيانات تواصل وتفاصيل بطاقات جزئية وأرقام حسابات بنكية ورموز الفروع ومعلومات الحساب، بدون كلمات مرور أو أرقام PIN.",
+     "27 ديسمبر: قالت الشركة إنها بلّغت العملاء المتأثرين وجهة حماية البيانات البريطانية (ICO)، وما رصدت نشاطًا مشبوهًا بعدها."
+    ],
+    "affected": "عملاء Vodafone في بريطانيا (أقل من 25 ألف). والدرس لكل عميل لشركة اتصالات أو خدمات: رقم حسابك البنكي مع بيانات تواصلك يكفي المحتال يتصل فيك بثقة.",
+    "steps": [
+     "إذا وصلك إشعار: راجع كشف حسابك والخصومات المباشرة بشكل أسبوعي لعدة أشهر.",
+     "لا تصدّق أي اتصال أو رسالة باسم Vodafone أو بنكك تطلب رمز تحقق أو تحويل، واتصل بالرقم الرسمي بنفسك.",
+     "بلّغ بنكك عن أي خصم مباشر ما تعرفه فورًا.",
+     "الشركات: قلّل البيانات البنكية المخزّنة في أنظمة خدمة العملاء، وراقب الوصول لها."
+    ]
+   },
+   "en": {
+    "title": "Vodafone UK breach exposed bank details: watch your account and beware of calls",
+    "summary": "Vodafone detected unauthorised access to its systems on 22 December and says fewer than 25,000 UK customers are affected. The data included bank account numbers and partial card details, but no passwords or PINs.",
+    "happened": [
+     "22 Dec: Vodafone detected the unauthorised access and took the affected systems offline.",
+     "According to a notice sent to customers, the exposed data included contact details, partial card details, bank account numbers and sort codes, and account information, but no passwords or PINs.",
+     "27 Dec: the company said it had notified affected customers and the UK Information Commissioner's Office, and had seen no further suspicious activity."
+    ],
+    "affected": "Vodafone UK customers (fewer than 25,000). The lesson applies to customers of any telecom or service provider: a bank account number plus your contact details is enough for a convincing fraud call.",
+    "steps": [
+     "If you got a notice: check your statements and direct debits weekly for the next few months.",
+     "Do not trust calls or messages in Vodafone's or your bank's name asking for a code or a transfer; call the official number yourself.",
+     "Report any direct debit you don't recognise to your bank straight away.",
+     "Companies: keep less bank data in customer-service systems and monitor who accesses it."
+    ]
+   },
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    }
+   ]
+  },
   {
    "id": "2026-12-27-adoptium-temurin-ci",
    "date": "2026-12-27",

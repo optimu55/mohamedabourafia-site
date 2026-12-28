@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-27T08:25:00+03:00",
- "bottom_line": "عطلة هادئة لكن المهاجمين شغّالين: أبقِ خوادم PaperCut بعيدة عن الإنترنت لين إصلاح 28 ديسمبر، وتحقّق من تنزيلات جافا Temurin، وراجع وش يوصل له المورّدين من بياناتك.",
+ "updated": "2026-12-28T08:30:00+03:00",
+ "bottom_line": "اختراق مؤكد لمنصة Blackboard التعليمية وحوادث متتالية في بنوك هندية؛ إذا عندك PaperCut افصله عن الإنترنت الحين وحدّثه أول ما ينزل التحديث الليلة.",
  "items": [
   {
    "tag": "حرج",
-   "title": "مهاجمون يستغلون ثغرات غير مرقّعة في خوادم الطباعة PaperCut المكشوفة على الإنترنت، والإصلاح متوقع 28 ديسمبر",
+   "title": "منصة Blackboard التعليمية متوقفة عالميًا بعد تأكيد دخول غير مصرّح به لأنظمتها",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+  },
+  {
+   "tag": "حرج",
+   "title": "ثغرات PaperCut لخوادم الطباعة تُستغل الحين، والتحديث المنتظر ينزل الليلة",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "tag": "مهم",
-   "title": "تسريب أسرار في خط بناء جافا Temurin لدى Adoptium وتعديل قائمة تنزيل لدقائق، ولا دليل حتى الآن على تلاعب بالإصدارات",
-   "source": "Eclipse Adoptium",
-   "url": "https://x.com/adoptium/status/2136389083517567181"
+   "title": "سلسلة حوادث سيبرانية في بنوك هندية: Axis تفصح، وSaraswat توقف خدماتها الرقمية احتياطًا",
+   "source": "Elets BFSI",
+   "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
   },
   {
    "tag": "مهم",
-   "title": "سرقة بيانات بطاقات ومعاملات من شركة المدفوعات الإيطالية Nexi، ومعها رمز CVV في حالات محدودة",
-   "source": "Reuters",
-   "url": "https://www.brecorder.com/news/40455315"
+   "title": "Coinbase تؤكد استغلال خلل في معالجة الإيداعات يوم الكريسماس، وتقول إن أموال العملاء سليمة",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
   },
   {
    "tag": "مهم",
-   "title": "هجوم يعطّل أنظمة وهواتف مستشفيات Orlando Health، والمستشفى يقول إن المهاجم استخدم أداة اختراق بالذكاء الاصطناعي",
-   "source": "Spectrum News",
-   "url": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
+   "title": "اختراق لدى Vodafone في بريطانيا كشف بيانات بنكية لأقل من 25 ألف عميل",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
   },
   {
    "tag": "مهم",
-   "title": "KFC اليابان تحقق في اختراق خدمة تحليل بيانات لدى مورّد قد يطال حتى 17.45 مليون عضو في التطبيق",
-   "source": "Security Affairs",
-   "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
-  },
-  {
-   "tag": "الخليج",
-   "title": "مجلس الأمن السيبراني الإماراتي يطلب من الجهات الحكومية والخاصة رفع الجاهزية والإبلاغ الفوري عن أي هجوم",
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/uae/uae-asks-govt-private-entities-enhance-response-cyber-threats"
+   "title": "مهاجمون دخلوا أنظمة سامسونج عبر شهادة أمنية مسروقة من أحد مورديها، حسب رويترز",
+   "source": "Reuters (via The Daily Star)",
+   "url": "https://www.thedailystar.net/news/technology/news/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-4371576"
   }
  ]
 }
