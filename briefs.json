@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-28T08:30:00+03:00",
+ "updated": "2026-12-29T08:20:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-29-papercut-fixes-out",
+   "date": "2026-12-29",
+   "tag": "critical",
+   "ar": {
+    "title": "نزل إصلاح PaperCut للثغرات المستغلة: حدّث خوادم الطباعة اليوم وافحصها",
+    "summary": "PaperCut أصدرت الإصدارين 26.0.8 و 25.0.15 لإصلاح سبع ثغرات في NG و MF، بعد هجمات موجّهة على الخوادم المكشوفة على الإنترنت.",
+    "happened": [
+     "24 ديسمبر 2026: PaperCut حذّرت من استغلال موجّه لخوادم NG/MF المكشوفة، باستخدام أدوات ذكاء اصطناعي لربط عدة ثغرات.",
+     "29 ديسمبر 2026: نزل الإصلاح في 26.0.8 و 25.0.15 مع نشرة أمنية تغطي سبع ثغرات، اثنتين منها حرجة (تنفيذ أوامر عن بعد ورفع صلاحيات).",
+     "الإصدار 24 وأقدم ما له إصلاح، والحل الترقية للإصدار 26."
+    ],
+    "affected": "الجهات اللي تستخدم PaperCut NG أو MF بالإصدار 26.0.7 أو 25.0.14 أو أقدم، وخصوصًا الخوادم المكشوفة على الإنترنت (جامعات ومدارس وشركات). الدرس يشمل كل نظام إداري داخلي مكشوف بدون داعي.",
+    "steps": [
+     "حدّث للإصدار 26.0.8 أو 25.0.15، وابدأ بالخوادم المكشوفة على الإنترنت خلال 24 ساعة.",
+     "لو عندك الإصدار 24 أو أقدم، رقّ للإصدار 26 لأنه ما فيه إصلاح لها.",
+     "اقفل وصول الإنترنت لواجهة الإدارة، حتى بعد التحديث.",
+     "افحص الخادم: حسابات مدير ما تعرفها، إضافات غريبة في مجلد server/lib-ext، أو ملف server.log ناقص أو معدّل.",
+     "لو لقيت علامات اختراق، أعد بناء الخادم من نسخة احتياطية نظيفة وغيّر كلمات المرور المرتبطة فيه."
+    ]
+   },
+   "en": {
+    "title": "PaperCut fixes for exploited flaws are out: update and check print servers today",
+    "summary": "PaperCut has released versions 26.0.8 and 25.0.15, fixing seven flaws in NG and MF after targeted attacks on internet-facing servers.",
+    "happened": [
+     "24 Dec 2026: PaperCut warned of targeted exploitation of internet-facing NG/MF servers, with attackers using AI tools to chain several flaws.",
+     "29 Dec 2026: fixes shipped in 26.0.8 and 25.0.15 with a bulletin covering seven flaws, two of them critical (remote code execution and privilege escalation).",
+     "Version 24 and older get no fix; the answer is to move to version 26."
+    ],
+    "affected": "Organisations running PaperCut NG or MF on 26.0.7, 25.0.14 or older, especially internet-facing servers (universities, schools and companies). The lesson applies to any internal admin system exposed to the internet without need.",
+    "steps": [
+     "Update to 26.0.8 or 25.0.15, starting with internet-facing servers within 24 hours.",
+     "If you run version 24 or older, move to version 26, as no fix is coming for those.",
+     "Keep the admin interface off the internet, even after updating.",
+     "Check the server for unknown admin accounts, unexpected plugins in server/lib-ext, or a missing or edited server.log.",
+     "If you find signs of compromise, rebuild from a clean backup and change related passwords."
+    ]
+   },
+   "sources": [
+    {
+     "name": "PaperCut security bulletin (29 Dec 2026)",
+     "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+    },
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/papercut-26-0-8-cve-2026-160619"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-spark-nz-breach",
+   "date": "2026-12-29",
+   "tag": "important",
+   "ar": {
+    "title": "اختراق عند Spark في نيوزيلندا كشف بيانات 85 ألف عميل: انتبه للرسائل والاتصالات",
+    "summary": "شركة Spark قالت إن معلومات قرابة 85 ألف عميل انوصل لها بدون إذن، منها الأسماء والإيميلات وأرقام الجوال وأرقام الحسابات.",
+    "happened": [
+     "26 ديسمبر 2026: Spark وعلامتها Skinny قفلت مواقعها احتياطيًا بعد نشاط مشبوه، ورجعت نفس اليوم.",
+     "28 ديسمبر 2026: الشركة أكدت الوصول لبيانات قرابة 85 ألف عميل، وعند حوالي 2,000 منهم العناوين كمان، وقالت إن بيانات البطاقات والبنوك وكلمات المرور ووثائق الهوية ما تأثرت.",
+     "الشركة بلّغت مكتب مفوض الخصوصية وتتواصل مع المتأثرين."
+    ],
+    "affected": "عملاء Spark و Skinny في نيوزيلندا. الدرس يشمل أي شركة اتصالات أو خدمة فيها بيانات عملاء: البيانات المسروقة تُستخدم غالبًا في رسائل احتيال مقنعة.",
+    "steps": [
+     "للأفراد: لا تضغط روابط في رسائل عن حسابك أو فاتورتك، وتأكد عن طريق التطبيق أو الموقع الرسمي.",
+     "للأفراد: لا تعطي أحد رمز التحقق أبدًا، حتى لو قال إنه من الشركة.",
+     "للأفراد: فعّل التحقق بخطوتين وغيّر كلمة المرور لو تستخدمها في أكثر من مكان.",
+     "للشركات: راجع من يقدر يوصل لبيانات العملاء من المواقع والبوابات، وراقب طلبات تغيير العنوان والبيانات."
+    ]
+   },
+   "en": {
+    "title": "Spark breach in New Zealand exposed 85,000 customers' details: watch for scam calls and texts",
+    "summary": "Spark says information on about 85,000 customers was accessed without authorisation, including names, emails, phone numbers and account numbers.",
+    "happened": [
+     "26 Dec 2026: Spark and its Skinny brand took their websites offline after suspicious activity and restored them the same day.",
+     "28 Dec 2026: Spark confirmed data of about 85,000 customers was accessed, with physical addresses for about 2,000 of them; it says card and bank details, passwords and ID documents were not involved.",
+     "Spark notified the Privacy Commissioner and is contacting those affected."
+    ],
+    "affected": "Spark and Skinny customers in New Zealand. The lesson applies to any telco or service holding customer data: stolen details are often reused in convincing scam messages.",
+    "steps": [
+     "Individuals: do not click links in messages about your account or bill; check through the official app or website.",
+     "Individuals: never share a verification code, even with someone claiming to be the company.",
+     "Individuals: turn on two-step verification and change any reused password.",
+     "Companies: review who can reach customer data through websites and portals, and monitor address and detail-change requests."
+    ]
+   },
+   "sources": [
+    {
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+    },
+    {
+     "name": "Stuff",
+     "url": "https://www.stuff.co.nz/nz-news/361075111/around-85000-customers-information-accessed-spark-cyber-breach"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cisa-kev-movable-type",
+   "date": "2026-12-29",
+   "tag": "important",
+   "ar": {
+    "title": "ثلاث ثغرات مستغلة فعليًا حسب CISA، منها Movable Type: حدّث قبل 31 ديسمبر",
+    "summary": "وكالة CISA الأمريكية أضافت ثلاث ثغرات لقائمة الثغرات المستغلة فعليًا، في نظام Movable Type ونسخة الويب من Rocket Terminal Emulator وجهاز وصول عن بعد.",
+    "happened": [
+     "28 ديسمبر 2026: CISA أضافت الثغرات الثلاث لقائمتها وأعطت الجهات الفيدرالية مهلة حتى 31 ديسمبر.",
+     "ثغرة Movable Type تسمح لمهاجم بدون تسجيل دخول يشغّل أوامر على الخادم.",
+     "ثغرة Rocket Terminal Emulator Web Edition سببها نقص في التحقق من الهوية، والثالثة تجاوز تسجيل دخول في جهاز وصول عن بعد (التفاصيل في تنبيه CISA)."
+    ],
+    "affected": "الجهات اللي تشغّل Movable Type أو Movable Type Premium، أو Rocket Terminal Emulator Web Edition، أو أجهزة الوصول عن بعد المذكورة في تنبيه CISA. الدرس يشمل كل نظام مكشوف على الإنترنت: قائمة CISA مرجع ممتاز لترتيب أولويات التحديث.",
+    "steps": [
+     "Movable Type: حدّث إلى 9.3.3 أو 9.0.13 أو 8.8.9 (و Premium إلى 9.3.3 أو 9.0.13 أو 2.21).",
+     "Rocket Terminal Emulator Web Edition: حدّث إلى 10.3.1.5.",
+     "راجع تنبيه CISA وتأكد إن ما عندك جهاز الوصول عن بعد المذكور، ولو عندك حدّثه الحين.",
+     "افحص السجلات بحثًا عن طلبات غريبة أو حسابات جديدة على هالأنظمة."
+    ]
+   },
+   "en": {
+    "title": "CISA flags three exploited flaws, including Movable Type: patch before 31 December",
+    "summary": "US agency CISA added three flaws to its list of actively exploited vulnerabilities, in Movable Type, Rocket Terminal Emulator Web Edition and a remote-access appliance.",
+    "happened": [
+     "28 Dec 2026: CISA added the three flaws to its catalogue and gave federal agencies until 31 December to fix them.",
+     "The Movable Type flaw lets an attacker with no login run code on the server.",
+     "The Rocket Terminal Emulator Web Edition flaw is a missing authentication check; the third is a login bypass in a remote-access appliance (details in the CISA alert)."
+    ],
+    "affected": "Organisations running Movable Type or Movable Type Premium, Rocket Terminal Emulator Web Edition, or the remote-access appliances named in the CISA alert. The lesson applies to any internet-facing system: the CISA list is a good guide to patch priority.",
+    "steps": [
+     "Movable Type: update to 9.3.3, 9.0.13 or 8.8.9 (Premium: 9.3.3, 9.0.13 or 2.21).",
+     "Rocket Terminal Emulator Web Edition: update to 10.3.1.5.",
+     "Read the CISA alert, check whether you run the named remote-access appliance, and update it now if you do.",
+     "Check logs on these systems for unusual requests or new accounts."
+    ]
+   },
+   "sources": [
+    {
+     "name": "CISA",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-blackboard-lms-breach",
    "date": "2026-12-28",

@@ -1,42 +1,36 @@
 {
- "updated": "2026-12-28T08:30:00+03:00",
- "bottom_line": "اختراق مؤكد لمنصة Blackboard التعليمية وحوادث متتالية في بنوك هندية؛ إذا عندك PaperCut افصله عن الإنترنت الحين وحدّثه أول ما ينزل التحديث الليلة.",
+ "updated": "2026-12-29T08:20:00+03:00",
+ "bottom_line": "نزل إصلاح PaperCut للثغرات المستغلة، فحدّث خوادمك اليوم وافحصها؛ وموجة اختراقات في نيوزيلندا تطال Spark وأنظمة الشرطة، فانتبه للرسائل اللي تطلب بياناتك.",
  "items": [
   {
    "tag": "حرج",
-   "title": "منصة Blackboard التعليمية متوقفة عالميًا بعد تأكيد دخول غير مصرّح به لأنظمتها",
+   "title": "PaperCut أصدرت الإصلاح لثغرات خوادم الطباعة المستغلة في هجمات بمساعدة الذكاء الاصطناعي: حدّث الحين",
+   "source": "PaperCut",
+   "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  },
+  {
+   "tag": "مهم",
+   "title": "وكالة CISA الأمريكية تضيف ثلاث ثغرات مستغلة فعليًا، منها نظام Movable Type، ومهلة الإصلاح 31 ديسمبر",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "tag": "مهم",
+   "title": "شركة الاتصالات Spark في نيوزيلندا: الوصول لبيانات قرابة 85 ألف عميل في حادثة سيبرانية",
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+  },
+  {
+   "tag": "مهم",
+   "title": "مواقع Nature وناشرها Springer Nature متوقفة من 24 ديسمبر بسبب حادثة سيبرانية، والعودة تدريجية هالأسبوع",
    "source": "The Next Web",
-   "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
-  },
-  {
-   "tag": "حرج",
-   "title": "ثغرات PaperCut لخوادم الطباعة تُستغل الحين، والتحديث المنتظر ينزل الليلة",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
   },
   {
    "tag": "مهم",
-   "title": "سلسلة حوادث سيبرانية في بنوك هندية: Axis تفصح، وSaraswat توقف خدماتها الرقمية احتياطًا",
-   "source": "Elets BFSI",
-   "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
-  },
-  {
-   "tag": "مهم",
-   "title": "Coinbase تؤكد استغلال خلل في معالجة الإيداعات يوم الكريسماس، وتقول إن أموال العملاء سليمة",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-  },
-  {
-   "tag": "مهم",
-   "title": "اختراق لدى Vodafone في بريطانيا كشف بيانات بنكية لأقل من 25 ألف عميل",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-  },
-  {
-   "tag": "مهم",
-   "title": "مهاجمون دخلوا أنظمة سامسونج عبر شهادة أمنية مسروقة من أحد مورديها، حسب رويترز",
-   "source": "Reuters (via The Daily Star)",
-   "url": "https://www.thedailystar.net/news/technology/news/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-4371576"
+   "title": "شرطة نيوزيلندا: مهاجمون سحبوا بعض المعلومات من نظام يديره مورّد خارجي قبل احتواء الهجوم",
+   "source": "1News",
+   "url": "https://1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system"
   }
  ]
 }

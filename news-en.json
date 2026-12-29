@@ -1,42 +1,36 @@
 {
- "updated": "2026-12-28T08:30:00+03:00",
- "bottom_line": "A confirmed breach at learning platform Blackboard and a run of incidents at Indian banks lead the day; if you run PaperCut, cut its internet exposure now and patch as soon as tonight's fix lands.",
+ "updated": "2026-12-29T08:20:00+03:00",
+ "bottom_line": "PaperCut has shipped fixes for its exploited print-server flaws, so update and check your servers today; a wave of breaches in New Zealand hits Spark and a police system, so treat account-related messages with care.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Blackboard's learning platform is offline worldwide after the company confirmed unauthorised access to its systems",
+   "title": "PaperCut releases fixes for print-server flaws exploited in AI-assisted attacks: update now",
+   "source": "PaperCut",
+   "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  },
+  {
+   "tag": "Important",
+   "title": "US agency CISA adds three actively exploited flaws, including in Movable Type; federal fix deadline is 31 December",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "tag": "Important",
+   "title": "New Zealand telco Spark says data of about 85,000 customers was accessed in a cyber incident",
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+  },
+  {
+   "tag": "Important",
+   "title": "Nature and publisher Springer Nature offline since 24 December after a cyber incident; phased return this week",
    "source": "The Next Web",
-   "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
-  },
-  {
-   "tag": "Critical",
-   "title": "Attackers are exploiting PaperCut print-server zero-days; the fixed versions are due tonight",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
   },
   {
    "tag": "Important",
-   "title": "Run of cyber incidents at Indian banks: Axis Bank discloses one and Saraswat Bank pauses digital banking",
-   "source": "Elets BFSI",
-   "url": "https://bfsi.eletsonline.com/axis-bank-saraswat-cyber-incident/"
-  },
-  {
-   "tag": "Important",
-   "title": "Coinbase confirms attackers abused a deposit-processing bug on Christmas Day; it says customer funds are safe",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-  },
-  {
-   "tag": "Important",
-   "title": "Vodafone UK breach exposed bank details of fewer than 25,000 customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-  },
-  {
-   "tag": "Important",
-   "title": "Hackers reached Samsung Electronics systems using a security certificate stolen from a supplier, Reuters reports",
-   "source": "Reuters (via The Daily Star)",
-   "url": "https://www.thedailystar.net/news/technology/news/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-4371576"
+   "title": "New Zealand Police say attackers took some information from a vendor-run system before the attack was contained",
+   "source": "1News",
+   "url": "https://1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system"
   }
  ]
 }
