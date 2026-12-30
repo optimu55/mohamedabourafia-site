@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:50:00+03:00",
+ "updated": "2026-12-30T20:25:00+03:00",
  "note": "Episodes oldest first. Arabic: t/d/k, English: te/de/ke. A card shows only with its own post link (u: instagram.com/reel/... or /p/...), on both / and /en/. Never a profile link.",
  "episodes": [
   {
@@ -143,6 +143,16 @@
    "te": "Anatomy of generative AI",
    "de": "What happens to your question before ChatGPT answers, and why it sometimes confidently makes things up.",
    "ke": "Anatomy"
+  },
+  {
+   "n": "15",
+   "t": "كود Gemini انسرق",
+   "d": "مهاجم دخل بيئة اختبار معزولة عند جوجل ونسخ كود نموذجين من Gemini 4. كيف دخل، ووش تراجع اليوم في حسابات شغلك.",
+   "k": "ريل",
+   "u": "https://www.instagram.com/reel/DhlFElTR-ey/",
+   "te": "Gemini's code was stolen",
+   "de": "An intruder got into an isolated Google test environment and copied code from two Gemini 4 models. How they got in, and what to check in your work accounts today.",
+   "ke": "Reel"
   }
  ]
 }
