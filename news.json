@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-29T08:20:00+03:00",
- "bottom_line": "نزل إصلاح PaperCut للثغرات المستغلة، فحدّث خوادمك اليوم وافحصها؛ وموجة اختراقات في نيوزيلندا تطال Spark وأنظمة الشرطة، فانتبه للرسائل اللي تطلب بياناتك.",
+ "updated": "2026-12-30T08:15:00+03:00",
+ "bottom_line": "المهاجمون استهدفوا منصات تحفظ مفاتيح غيرهم: اختراق خدمة Citrix السحابية و Ansible Galaxy، فغيّر الأسرار المخزنة فيها، و حدّث mailcow و HaloPSA اليوم.",
  "items": [
   {
    "tag": "حرج",
-   "title": "PaperCut أصدرت الإصلاح لثغرات خوادم الطباعة المستغلة في هجمات بمساعدة الذكاء الاصطناعي: حدّث الحين",
-   "source": "PaperCut",
-   "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   "title": "اختراق خدمة Citrix السحابية لإدارة الأجهزة وسرقة بيانات عملاء: غيّر كل كلمات المرور والمفاتيح المخزنة فيها",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  {
+   "tag": "حرج",
+   "title": "اختراق منصة Ansible Galaxy بثغرة غير معروفة منذ 7 ديسمبر: راجع كل حزمة نزّلتها منها",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+  },
+  {
+   "tag": "حرج",
+   "title": "هجمات فعلية على ثغرة في بريد mailcow تكشف الملفات بدون تسجيل دخول: حدّث للإصدار 2026-12b",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
   },
   {
    "tag": "مهم",
-   "title": "وكالة CISA الأمريكية تضيف ثلاث ثغرات مستغلة فعليًا، منها نظام Movable Type، ومهلة الإصلاح 31 ديسمبر",
-   "source": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+   "title": "Google تؤكد سرقة شيفرة نموذجين من Gemini 4 من بيئة اختبار سحابية عبر بيانات دخول موظف",
+   "source": "Alphabet (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
   },
   {
    "tag": "مهم",
-   "title": "شركة الاتصالات Spark في نيوزيلندا: الوصول لبيانات قرابة 85 ألف عميل في حادثة سيبرانية",
-   "source": "1News",
-   "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
-  },
-  {
-   "tag": "مهم",
-   "title": "مواقع Nature وناشرها Springer Nature متوقفة من 24 ديسمبر بسبب حادثة سيبرانية، والعودة تدريجية هالأسبوع",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
-  },
-  {
-   "tag": "مهم",
-   "title": "شرطة نيوزيلندا: مهاجمون سحبوا بعض المعلومات من نظام يديره مورّد خارجي قبل احتواء الهجوم",
-   "source": "1News",
-   "url": "https://1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system"
+   "title": "استغلال ثغرة خطيرة في HaloPSA على الخوادم المستضافة ذاتيًا: افصلها وطبّق الإصلاح",
+   "source": "BleepingComputer",
+   "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
   }
  ]
 }

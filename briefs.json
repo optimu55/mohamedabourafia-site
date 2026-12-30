@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-29T08:20:00+03:00",
+ "updated": "2026-12-30T08:15:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-30-citrix-cem-cloud-breach",
+   "date": "2026-12-30",
+   "tag": "critical",
+   "ar": {
+    "title": "اختراق خدمة Citrix السحابية لإدارة الأجهزة: غيّر كل المفاتيح وكلمات المرور المخزنة فيها",
+    "summary": "مهاجم استغل ثغرة في مكوّن قديم داخل خدمة Citrix Endpoint Management السحابية ونسخ بيانات عملاء، و Citrix تطلب من كل عملاء الخدمة تغيير كل بيانات الدخول المخزنة فيها.",
+    "happened": [
+     "حوالي 24 ديسمبر 2026: المهاجم استغل ثغرة في مكوّن Apache Axis 1.4 المنتهي دعمه داخل الخدمة السحابية، وهي ثغرة معروفة ومستغلة من نوفمبر.",
+     "28 ديسمبر 2026: Citrix أعلنت الحادثة وقالت إن الثغرة انسدّت في الخدمة، بدون ما تذكر عدد العملاء المتأثرين أو من وراء الهجوم.",
+     "البيانات المكشوفة حسب التقارير: أسماء المستخدمين وإيميلاتهم وأرقام جوالاتهم، وتفاصيل الأجهزة ومنها سجل المواقع، وبيانات الدخول والشهادات والمفاتيح المضبوطة في الخدمة."
+    ],
+    "affected": "عملاء خدمة Citrix Endpoint Management السحابية حول العالم، وكذلك من يشغّل XenMobile Server داخل شبكته بدون آخر إصلاح. الدرس يشمل كل جهة تخزّن مفاتيح وشهادات حساسة في خدمة سحابية لطرف ثالث.",
+    "steps": [
+     "غيّر مفاتيح الـ API ورموز الدخول في الخدمة، ومنها رموز Apple VPP و DEP، وجدّد شهادة APNs بنفس اسم المنظمة و Apple ID عشان ما تحتاج تعيد تسجيل الأجهزة.",
+     "غيّر كلمات مرور حسابات AD و Entra ID المربوطة بالخدمة، ومنها حساب الربط LDAP.",
+     "غيّر كلمات مرور الواي فاي والـ VPN اللي توزّعها عبر سياسات الأجهزة.",
+     "راجع الأجهزة والحسابات المسجلة وأي نشاط غريب من 24 ديسمبر، ونبّه الموظفين من رسائل تصيّد باسمهم وأرقامهم.",
+     "لو عندك XenMobile Server داخلي: ثبّت 10.15 Rolling Patch 15 Hotfix أو 10.16 Rolling Patch 10 Hotfix أو أحدث، لأن الإصدارات الأساسية ما فيها الإصلاح."
+    ]
+   },
+   "en": {
+    "title": "Citrix device-management cloud breached: rotate every key and password stored in it",
+    "summary": "An attacker exploited a flaw in an outdated component of Citrix's Endpoint Management cloud service and copied customer data; Citrix is telling all customers of the service to rotate every credential stored in it.",
+    "happened": [
+     "Around 24 December 2026: the attacker exploited a flaw in the end-of-life Apache Axis 1.4 component inside the hosted service, a flaw known and exploited since November.",
+     "28 December 2026: Citrix disclosed the incident and said the flaw is fixed on the service; it has not said how many customers were affected or who was behind it.",
+     "Data reportedly exposed: user names, emails and mobile numbers, device details including location history, and the credentials, certificates and keys configured in the service."
+    ],
+    "affected": "Customers of the Citrix Endpoint Management cloud service worldwide, and anyone running on-premises XenMobile Server without the latest hotfix. The lesson applies to any organisation that stores sensitive keys and certificates in a third-party cloud service.",
+    "steps": [
+     "Rotate API keys and access tokens in the service, including Apple VPP and DEP tokens, and renew the APNs certificate with the same organisation name and Apple ID to avoid re-enrolling devices.",
+     "Reset the AD and Entra ID credentials connected to the service, including the LDAP bind account.",
+     "Change Wi-Fi and VPN passwords pushed through device policies.",
+     "Review enrolled devices and accounts for unusual activity since 24 December, and warn staff to expect phishing that uses their names and phone numbers.",
+     "On-premises XenMobile Server: install 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix or later; the base rolling patches do not include the fix."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Citrix",
+     "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-ansible-galaxy-breach",
+   "date": "2026-12-30",
+   "tag": "critical",
+   "ar": {
+    "title": "اختراق منصة Ansible Galaxy: راجع الحزم اللي نزّلتها من 7 ديسمبر",
+    "summary": "مهاجمون استغلوا ثغرة غير معروفة في منصة Ansible Galaxy المجتمعية ورفعوا حزمًا خبيثة، والمنصة متوقفة من 26 ديسمبر والتحقيق مستمر.",
+    "happened": [
+     "7 ديسمبر 2026: بداية الاختراق حسب الباحثين، مع رفع حزم مصممة لسرقة بيانات الدخول من خوادم المنصة.",
+     "26 ديسمبر 2026: اكتُشف الاختراق ووقفت المنصة، و فريق Ansible أكد الحادثة وغيّر بيانات الدخول وأنهى جلسات كل المستخدمين.",
+     "حسب تقارير، آخر حزمة خبيثة حاولت تقرأ رموز ربط GitHub الخاصة بالمستخدمين من قاعدة البيانات، وما فيه تأكيد إلى الآن إنها انسرقت أو استُخدمت."
+    ],
+    "affected": "فرق التقنية والـ DevOps اللي تنزّل حزم Ansible من galaxy.ansible.com، ومنها خطوط البناء الآلي والمرايا الداخلية؛ الخدمة المدفوعة من Red Hat كانت تعمل حسب التقارير. الدرس يشمل كل جهة تعتمد على مستودعات برمجيات عامة بدون تحقق.",
+    "steps": [
+     "ألغِ صلاحية تطبيق \"Ansible Galaxy\" من إعدادات حسابك في GitHub حتى لو سجلت دخول فقط.",
+     "غيّر أي رمز API لـ Galaxy تستخدمه للنشر.",
+     "حصر كل حزمة نزلت من Galaxy من 7 ديسمبر، وقارنها بالنسخ الموسومة في git أو إصدارات GitHub بدل Galaxy، ولا تنزّل منها لين يتأكد الوضع.",
+     "احتفظ بذاكرة البناء والمرايا للتحقيق بدل حذفها، ولو لقيت فرق ما له تفسير اعتبر الأجهزة اللي شغّلته مكشوفة وغيّر كلمات المرور والمفاتيح اللي توصل لها.",
+     "لو تشغّل galaxy_ng أو Private Automation Hub: اضبط run_ansible_doc = False وراجع عمليات الاستيراد من 7 ديسمبر."
+    ]
+   },
+   "en": {
+    "title": "Ansible Galaxy breached: check every collection you pulled since 7 December",
+    "summary": "Attackers exploited an unknown flaw in the community Ansible Galaxy hub and uploaded malicious collections; the site has been offline since 26 December while the investigation continues.",
+    "happened": [
+     "7 December 2026: the intrusion began, according to researchers, with uploads built to steal credentials from the platform's servers.",
+     "26 December 2026: the breach was found and the site went offline; the Ansible team confirmed the incident, rotated credentials and ended all user sessions.",
+     "Reportedly, the last malicious upload tried to read users' GitHub connection tokens from the database; there is no confirmation yet that any were stolen or used."
+    ],
+    "affected": "IT and DevOps teams that pull Ansible collections from galaxy.ansible.com, including automated build pipelines and internal mirrors; Red Hat's paid service was reported as working. The lesson applies to any organisation that relies on public software registries without verification.",
+    "steps": [
+     "Revoke the \"Ansible Galaxy\" app in your GitHub settings, even if you only signed in.",
+     "Rotate any Galaxy API token used for publishing.",
+     "List every collection fetched from Galaxy since 7 December, check it against git tags or GitHub releases rather than Galaxy, and stop fetching from Galaxy until the picture is clear.",
+     "Keep build caches and mirrors for investigation instead of purging them; if a difference cannot be explained, treat the hosts that ran it as exposed and rotate the credentials they can reach.",
+     "Running galaxy_ng or Private Automation Hub: set run_ansible_doc = False and review imports since 7 December."
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-mailcow-sogo-exploited",
+   "date": "2026-12-30",
+   "tag": "critical",
+   "ar": {
+    "title": "هجمات على ثغرة في بريد mailcow تكشف الصناديق بدون دخول: حدّث للإصدار 2026-12b",
+    "summary": "mailcow أصدرت تحديثًا طارئًا لثغرة في مكوّن SOGo تسمح بقراءة ملفات الخادم بدون تسجيل دخول، وتقول إن الثغرة تُستغل فعليًا.",
+    "happened": [
+     "28 ديسمبر 2026: mailcow نشرت الإصدار 2026-12b كتحديث أمني حرج، وقالت إنها استلمت بلاغات عن هجمات فعلية.",
+     "الثغرة تسمح لأي شخص يقرأ ملفات داخل حاوية SOGo بدون دخول، وهذا ممكن يوصله لكل صناديق البريد على الخادم، وما لها رقم CVE إلى الآن.",
+     "الإصداران 2026-12 و 2026-12a ما فيهم الإصلاح، وخوادم SOGo المستقلة ما لها إصلاح رسمي إلى الآن."
+    ],
+    "affected": "خوادم البريد المستضافة ذاتيًا بنظام mailcow إلى الإصدار 2026-12a، لأن SOGo مفعّل افتراضيًا (شركات صغيرة ومدارس ومزودي استضافة). الدرس يشمل كل من يشغّل بريد إلكتروني بنفسه ويحتاج يتابع التحديثات أول بأول.",
+    "steps": [
+     "حدّث الحين: شغّل ./update.sh داخل مجلد mailcow-dockerized وتأكد إن الإصدار صار 2026-12b.",
+     "لو ضبطت DOVECOT_MASTER_PASS يدويًا، غيّره بعد التحديث وشغّل docker compose up -d.",
+     "لو ما تقدر تحدّث اليوم: اضبط SKIP_SOGO=y في mailcow.conf (يوقف البريد عبر المتصفح والتقويم و ActiveSync) أو طبّق حل nginx المؤقت من ملاحظات الإصدار.",
+     "افحص سجلات nginx عن طلبات فيها شرطات معكوسة أو نقاط أو شرطات مشفّرة، ولو فيه شي نجح راجع دخول الصناديق في نفس الوقت واعتبرها حادثة محتملة."
+    ]
+   },
+   "en": {
+    "title": "mailcow webmail flaw under attack exposes mailboxes without login: update to 2026-12b",
+    "summary": "mailcow has released an emergency update for a flaw in its SOGo component that lets anyone read server files without logging in, and says the flaw is being exploited.",
+    "happened": [
+     "28 December 2026: mailcow published version 2026-12b as a critical security update, saying it had received reports of attacks.",
+     "The flaw lets anyone read files inside the SOGo container without logging in, which can lead to every mailbox on the server; no CVE number has been assigned yet.",
+     "Versions 2026-12 and 2026-12a do not contain the fix, and standalone SOGo servers have no official fix yet."
+    ],
+    "affected": "Self-hosted mailcow mail servers up to 2026-12a, since SOGo is enabled by default (small businesses, schools, hosting providers). The lesson applies to anyone running their own email who needs to track updates closely.",
+    "steps": [
+     "Update now: run ./update.sh in the mailcow-dockerized folder and confirm the server is on 2026-12b.",
+     "If you set DOVECOT_MASTER_PASS manually, change it after updating and run docker compose up -d.",
+     "If you cannot update today: set SKIP_SOGO=y in mailcow.conf (this turns off webmail, calendars and ActiveSync) or apply the temporary nginx rules from the release notes.",
+     "Search nginx logs for request paths with backslashes, dot segments or encoded slashes; if any succeeded, review mailbox logins from that time and treat it as a possible incident."
+    ]
+   },
+   "sources": [
+    {
+     "name": "mailcow",
+     "url": "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-papercut-fixes-out",
    "date": "2026-12-29",

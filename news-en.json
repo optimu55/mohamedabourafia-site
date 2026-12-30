@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-29T08:20:00+03:00",
- "bottom_line": "PaperCut has shipped fixes for its exploited print-server flaws, so update and check your servers today; a wave of breaches in New Zealand hits Spark and a police system, so treat account-related messages with care.",
+ "updated": "2026-12-30T08:15:00+03:00",
+ "bottom_line": "Attackers went after platforms that hold other people's keys: Citrix's device-management cloud and Ansible Galaxy were breached, so rotate secrets stored there, and patch mailcow and HaloPSA today.",
  "items": [
   {
    "tag": "Critical",
-   "title": "PaperCut releases fixes for print-server flaws exploited in AI-assisted attacks: update now",
-   "source": "PaperCut",
-   "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   "title": "Citrix device-management cloud breached and customer data copied: rotate every credential stored in it",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  {
+   "tag": "Critical",
+   "title": "Ansible Galaxy hub breached through an unknown flaw since 7 December: check every collection you pulled",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+  },
+  {
+   "tag": "Critical",
+   "title": "Attacks hit a mailcow webmail flaw that reads files without login: update to 2026-12b now",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
   },
   {
    "tag": "Important",
-   "title": "US agency CISA adds three actively exploited flaws, including in Movable Type; federal fix deadline is 31 December",
-   "source": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+   "title": "Google confirms code for two Gemini 4 models was stolen from a cloud test environment via an employee credential",
+   "source": "Alphabet (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
   },
   {
    "tag": "Important",
-   "title": "New Zealand telco Spark says data of about 85,000 customers was accessed in a cyber incident",
-   "source": "1News",
-   "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
-  },
-  {
-   "tag": "Important",
-   "title": "Nature and publisher Springer Nature offline since 24 December after a cyber incident; phased return this week",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
-  },
-  {
-   "tag": "Important",
-   "title": "New Zealand Police say attackers took some information from a vendor-run system before the attack was contained",
-   "source": "1News",
-   "url": "https://1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system"
+   "title": "Critical HaloPSA flaw exploited on self-hosted servers: take them offline and apply the patch",
+   "source": "BleepingComputer",
+   "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
   }
  ]
 }
