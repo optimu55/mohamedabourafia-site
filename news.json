@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-30T08:15:00+03:00",
- "bottom_line": "المهاجمون استهدفوا منصات تحفظ مفاتيح غيرهم: اختراق خدمة Citrix السحابية و Ansible Galaxy، فغيّر الأسرار المخزنة فيها، و حدّث mailcow و HaloPSA اليوم.",
+ "updated": "2026-12-31T08:20:00+03:00",
+ "bottom_line": "المهاجمون يستغلون ثغرات قديمة وحسابات موظفين: حدّث GLPI و NetScaler و Nu HTML Checker اليوم، و تأكد من أي طلب تغيير حساب بنكي قبل الدفع.",
  "items": [
   {
    "tag": "حرج",
-   "title": "اختراق خدمة Citrix السحابية لإدارة الأجهزة وسرقة بيانات عملاء: غيّر كل كلمات المرور والمفاتيح المخزنة فيها",
+   "title": "CISA تحذّر من استغلال ثغرة أداة فحص HTML اللي اخترقت W3C، و ثغرتين في GLPI و أجهزة CAREL",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
   },
   {
    "tag": "حرج",
-   "title": "اختراق منصة Ansible Galaxy بثغرة غير معروفة منذ 7 ديسمبر: راجع كل حزمة نزّلتها منها",
+   "title": "مهاجم يمسح آلاف أجهزة Citrix NetScaler غير المحدّثة و يسرق 94 جلسة دخول في ثوانٍ",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-  },
-  {
-   "tag": "حرج",
-   "title": "هجمات فعلية على ثغرة في بريد mailcow تكشف الملفات بدون تسجيل دخول: حدّث للإصدار 2026-12b",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
   },
   {
    "tag": "مهم",
-   "title": "Google تؤكد سرقة شيفرة نموذجين من Gemini 4 من بيئة اختبار سحابية عبر بيانات دخول موظف",
-   "source": "Alphabet (SEC filing)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+   "title": "Zoho تؤكد سرقة بيانات عملاء بعد خداع موظفَين: انتبه لطلبات تغيير الحساب البنكي",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
   },
   {
    "tag": "مهم",
-   "title": "استغلال ثغرة خطيرة في HaloPSA على الخوادم المستضافة ذاتيًا: افصلها وطبّق الإصلاح",
-   "source": "BleepingComputer",
-   "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
+   "title": "اختراق أنظمة داخلية في مؤسسة Apache عبر نسخة تجريبية عامة من Syncope",
+   "source": "Apache Software Foundation",
+   "url": "https://infra.apache.org/blog/security-notice-2026.html"
+  },
+  {
+   "tag": "مهم",
+   "title": "مكتب الحكومة في سلوفاكيا يؤكد هجوماً سيبرانياً و يوقف بعض الخدمات احتياطاً",
+   "source": "The Record",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office"
+  },
+  {
+   "tag": "الخليج",
+   "title": "أبوظبي الوطنية للتكافل تعلن حادثة سيبرانية قد تكون كشفت وثائق هوية لعملاء",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396"
   }
  ]
 }

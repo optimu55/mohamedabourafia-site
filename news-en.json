@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-30T08:15:00+03:00",
- "bottom_line": "Attackers went after platforms that hold other people's keys: Citrix's device-management cloud and Ansible Galaxy were breached, so rotate secrets stored there, and patch mailcow and HaloPSA today.",
+ "updated": "2026-12-31T08:20:00+03:00",
+ "bottom_line": "Attackers are cashing in on old flaws and staff accounts: patch GLPI, NetScaler and Nu HTML Checker today, and verify any bank-detail change request before paying.",
  "items": [
   {
    "tag": "Critical",
-   "title": "Citrix device-management cloud breached and customer data copied: rotate every credential stored in it",
+   "title": "CISA warns the HTML-checker flaw behind the W3C breach is exploited, along with GLPI and CAREL device flaws",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
   },
   {
    "tag": "Critical",
-   "title": "Ansible Galaxy hub breached through an unknown flaw since 7 December: check every collection you pulled",
+   "title": "Attacker scans thousands of unpatched Citrix NetScaler devices and grabs 94 valid sessions in seconds",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-  },
-  {
-   "tag": "Critical",
-   "title": "Attacks hit a mailcow webmail flaw that reads files without login: update to 2026-12b now",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
   },
   {
    "tag": "Important",
-   "title": "Google confirms code for two Gemini 4 models was stolen from a cloud test environment via an employee credential",
-   "source": "Alphabet (SEC filing)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+   "title": "Zoho confirms customer data theft after two staff accounts were tricked: beware of bank-change requests",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
   },
   {
    "tag": "Important",
-   "title": "Critical HaloPSA flaw exploited on self-hosted servers: take them offline and apply the patch",
-   "source": "BleepingComputer",
-   "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
+   "title": "Apache Software Foundation internal systems breached through a public Syncope demo",
+   "source": "Apache Software Foundation",
+   "url": "https://infra.apache.org/blog/security-notice-2026.html"
+  },
+  {
+   "tag": "Important",
+   "title": "Slovakia's Government Office confirms a cyberattack and takes some services offline",
+   "source": "The Record",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office"
+  },
+  {
+   "tag": "Gulf",
+   "title": "Abu Dhabi National Takaful reports a cyber incident that may have exposed customer ID documents",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396"
   }
  ]
 }

@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-30T08:15:00+03:00",
+ "updated": "2026-12-31T08:20:00+03:00",
  "briefs": [
+  {
+   "id": "2026-12-31-w3c-validator-glpi-kev",
+   "date": "2026-12-31",
+   "tag": "critical",
+   "ar": {
+    "title": "ثغرة أداة فحص HTML اللي اخترقت W3C صارت على قائمة CISA: حدّثها مع GLPI اليوم",
+    "summary": "CISA أضافت أربع ثغرات مستغلة فعلياً، منها ثغرة Nu HTML Checker اللي دخل منها المهاجم على W3C، و ثغرتين في GLPI و ثغرة كلمات مرور متوقعة في أجهزة CAREL boss.",
+    "happened": [
+     "19 و 20 ديسمبر 2026: مهاجم استغل ثغرة في أداة Nu HTML Checker على خوادم W3C، و تنقّل لأنظمة داخلية خلال 32 ساعة باستخدام مفاتيح SSH و كلمات مرور لقاها.",
+     "W3C قالت إن المكشوف يشمل كلمات مرور الحسابات (مشفّرة بالتجزئة) و قواعد بيانات الأعضاء و بعض الإيميلات و الوثائق و الكود المصدري، و أعادت ضبط كل كلمات المرور.",
+     "29 ديسمبر 2026: CISA أضافت الثغرة مع ثغرتين في GLPI و ثغرة CAREL boss لقائمة الثغرات المستغلة، و طلبت من الجهات الفيدرالية إصلاحها قبل 1 يناير 2027."
+    ],
+    "affected": "أي جهة تشغّل Nu HTML Checker أو vnu-jar بنفسها، أو نظام GLPI لإدارة خدمات تقنية المعلومات مع إضافة genericobject، أو أجهزة CAREL boss لمراقبة المباني و التبريد، و كل من عنده حساب W3C. الدرس يشمل كل جهة تشغّل أدوات مفتوحة على الإنترنت تقبل مدخلات من الزوار.",
+    "steps": [
+     "حدّث Nu HTML Checker و vnu-jar للإصدار 26.12.22، و لو ما تقدر الحين اقفل الوصول لها من الإنترنت.",
+     "حدّث GLPI لآخر إصدار و إضافة genericobject للإصدار 2.14.15 أو أحدث، و راجع ملفات الترجمة و مجلد files بحثاً عن ملفات PHP غريبة.",
+     "حدّث أجهزة CAREL boss لحزمة الخدمة 1.15.0 أو إصلاحها، و غيّر كلمات مرور الحسابات المدمجة، و لا تخلّي واجهتها مكشوفة على الإنترنت.",
+     "لو عندك حساب W3C: عيّن كلمة مرور جديدة، و غيّرها في أي موقع ثاني تستخدم فيه نفس الكلمة."
+    ]
+   },
+   "en": {
+    "title": "Flaw behind the W3C breach is now on CISA's exploited list: patch it and GLPI today",
+    "summary": "CISA added four actively exploited flaws, including the Nu HTML Checker bug used to break into W3C, two GLPI flaws and a predictable-credentials flaw in CAREL boss supervisors.",
+    "happened": [
+     "19-20 December 2026: an attacker exploited a flaw in the Nu HTML Checker on W3C servers and moved to internal systems within 32 hours using SSH keys and passwords found there.",
+     "W3C says exposed data includes hashed account passwords, member databases, some mailboxes, documents and source code; it reset every account password.",
+     "29 December 2026: CISA added the flaw, two GLPI flaws and the CAREL boss flaw to its exploited list, giving US federal agencies until 1 January 2027 to fix them."
+    ],
+    "affected": "Anyone self-hosting Nu HTML Checker or vnu-jar, running GLPI IT service management with the genericobject plugin, or using CAREL boss building and refrigeration supervisors, plus every W3C account holder. The lesson applies to any organisation running internet-facing tools that process visitor input.",
+    "steps": [
+     "Update Nu HTML Checker and vnu-jar to 26.12.22; if you cannot yet, block internet access to them.",
+     "Update GLPI to the latest release and the genericobject plugin to 2.14.15 or later, then check locale files and the files folder for unexpected PHP.",
+     "Update CAREL boss to Service Pack 1.15.0 or its hotfix, change built-in account passwords and keep the web interface off the internet.",
+     "W3C account holders: set a new password and change it anywhere else you reused it."
+    ]
+   },
+   "sources": [
+    {
+     "name": "W3C",
+     "url": "https://w3.org/blog/2026/security-incident-of-19-20-december-2026"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-zoho-customer-data",
+   "date": "2026-12-31",
+   "tag": "important",
+   "ar": {
+    "title": "Zoho تؤكد سرقة بيانات عملاء: تأكد من أي طلب تغيير حساب بنكي قبل الدفع",
+    "summary": "مهاجمون خدعوا موظفَين في Zoho و سيطروا على حساباتهم، و نسخوا بيانات عملاء تشمل الفواتير و العقود و جهات الاتصال، و هذا يفتح الباب لاحتيال الفواتير.",
+    "happened": [
+     "Zoho أعلنت في 31 ديسمبر 2026 أن مهاجمين استولوا على حسابَي موظفين بالهندسة الاجتماعية، و استخدموا واحد منهم لنسخ بيانات من نظام سجلات العملاء.",
+     "البيانات المحتمل كشفها: أسماء و مسميات وظيفية و إيميلات و أرقام جوال و عناوين شركات، و تفاصيل الاشتراكات و التجديد و الفواتير و العقود، و سجلات المبيعات و الدعم.",
+     "Zoho تقول إن كلمات المرور و أرقام البطاقات و الحسابات البنكية و بيانات العملاء داخل تطبيقاتها ما انكشفت، و إنها قطعت وصول المهاجمين و تتواصل مع المتأثرين."
+    ],
+    "affected": "عملاء Zoho من الشركات حول العالم، خصوصاً فرق المالية و المشتريات اللي تدفع فواتير Zoho. الدرس يشمل كل شركة: بيانات الفواتير و جهات الاتصال المسروقة تُستخدم في رسائل احتيال تبدو حقيقية جداً.",
+    "steps": [
+     "للشركات: نبّه فريق المالية الحين أن أي طلب تغيير حساب بنكي باسم Zoho أو مورّد ثاني لازم يتأكدون منه بالاتصال على رقم يعرفونه، مو الرقم اللي في الرسالة.",
+     "لا تعطي أحد كلمة مرور أو رمز تحقق، و تجاهل أي طلب دفع ببطاقات هدايا أو عملات رقمية.",
+     "فعّل التحقق الثنائي لحسابات Zoho و راجع المستخدمين و الصلاحيات.",
+     "لو حوّلت فلوس لحساب مشبوه: كلّم البنك فوراً."
+    ]
+   },
+   "en": {
+    "title": "Zoho confirms customer data was stolen: verify any bank-detail change before paying",
+    "summary": "Attackers tricked two Zoho employees, took over their accounts and copied customer records including invoices, contracts and contacts, which sets up convincing invoice fraud.",
+    "happened": [
+     "On 31 December 2026 Zoho said attackers used social engineering to take over two employee accounts and used one to copy data from its customer records system.",
+     "Possibly exposed: names, job titles, emails, phone numbers, company addresses, subscription, renewal, invoice and contract details, and sales and support records.",
+     "Zoho says passwords, card and bank numbers and customer data inside its apps were not exposed; it has cut off the attackers and is contacting affected customers."
+    ],
+    "affected": "Zoho business customers worldwide, especially finance and procurement teams that pay Zoho invoices. The lesson applies to every company: stolen billing and contact data makes fraud emails look genuine.",
+    "steps": [
+     "Companies: tell finance now that any bank-detail change in Zoho's or any supplier's name must be confirmed by calling a number you already know, not one in the message.",
+     "Never share passwords or one-time codes, and ignore any request to pay by gift card or cryptocurrency.",
+     "Turn on two-factor authentication for Zoho accounts and review users and permissions.",
+     "If money already went to a suspicious account, call your bank immediately."
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-adnt-takaful-incident",
+   "date": "2026-12-31",
+   "tag": "gulf",
+   "ar": {
+    "title": "أبوظبي الوطنية للتكافل تعلن حادثة سيبرانية: احذر من طلبات بياناتك",
+    "summary": "شركة التأمين الإماراتية أفصحت عن حادثة سيبرانية قد تكون كشفت وثائق هوية قديمة لعملاء أفراد و شركات، و تقول إنها احتوت الحادثة.",
+    "happened": [
+     "28 ديسمبر 2026: الشركة أفصحت لسوق أبوظبي للأوراق المالية عن حادثة سيبرانية، و قالت إن التقييم يشير إلى أن سجلات مؤرشفة قديمة ربما تعرضت للاختراق.",
+     "البيانات المحتمل كشفها وثائق هوية شخصية لعملاء أفراد و شركات، و الشركة ما أكدت سرقتها أو إساءة استخدامها و ما ذكرت عدد المتأثرين.",
+     "الشركة أبلغت مصرف الإمارات المركزي و الجهات التنظيمية، و قالت إن عملياتها مستمرة بدون أثر مالي جوهري."
+    ],
+    "affected": "عملاء أبوظبي الوطنية للتكافل من الأفراد و الشركات في الإمارات. الدرس يشمل شركات التأمين و المالية في الخليج: الأرشيف القديم فيه وثائق هوية حساسة و يحتاج نفس حماية الأنظمة الحية.",
+    "steps": [
+     "للأفراد: تأكد من هوية أي أحد يطلب بياناتك الشخصية أو المالية، حتى لو استخدم اسم الشركة و معلوماتك الصحيحة.",
+     "راقب حساباتك البنكية و بلّغ الشركة عن أي عملية مشبوهة.",
+     "للشركات: راجع الأرشيف القديم و احذف ما لا تحتاجه، و شفّر وثائق الهوية و قيّد الوصول لها."
+    ]
+   },
+   "en": {
+    "title": "Abu Dhabi National Takaful reports a cyber incident: be wary of requests for your details",
+    "summary": "The UAE insurer disclosed a cyber incident that may have exposed older archived ID documents of individual and corporate customers; it says the incident is contained.",
+    "happened": [
+     "28 December 2026: the company told the Abu Dhabi Securities Exchange about a cyber incident, saying its assessment shows older archived records may have been compromised.",
+     "Possibly exposed: personal identification documents of individual and corporate customers; the company has not confirmed theft or misuse or said how many people are affected.",
+     "It notified the Central Bank of the UAE and other regulators and says operations continue with no material financial impact."
+    ],
+    "affected": "Individual and corporate customers of Abu Dhabi National Takaful in the UAE. The lesson applies to Gulf insurers and financial firms: old archives hold sensitive ID documents and need the same protection as live systems.",
+    "steps": [
+     "Individuals: verify the identity of anyone asking for personal or financial details, even if they use the company's name and your correct information.",
+     "Watch your bank accounts and report any suspicious transaction to the company.",
+     "Companies: review old archives, delete what you no longer need, and encrypt and restrict access to ID documents."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396"
+    }
+   ]
+  },
   {
    "id": "2026-12-30-citrix-cem-cloud-breach",
    "date": "2026-12-30",
