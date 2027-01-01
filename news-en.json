@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-31T08:20:00+03:00",
- "bottom_line": "Attackers are cashing in on old flaws and staff accounts: patch GLPI, NetScaler and Nu HTML Checker today, and verify any bank-detail change request before paying.",
+ "updated": "2027-01-01T08:30:00+03:00",
+ "bottom_line": "Attackers kept hitting servers and admin tools over New Year: patch vCenter, PaperCut and HaloPSA today, and if you use ZeroTier, recreate your networks.",
  "items": [
   {
    "tag": "Critical",
-   "title": "CISA warns the HTML-checker flaw behind the W3C breach is exploited, along with GLPI and CAREL device flaws",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+   "title": "CISA warns VMware vCenter and PaperCut flaws are being exploited; US agencies must patch by 2 January",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
   },
   {
    "tag": "Critical",
-   "title": "Attacker scans thousands of unpatched Citrix NetScaler devices and grabs 94 valid sessions in seconds",
+   "title": "Wyoming declares a cyber emergency after data theft, as a campaign hits web apps in more than 25 US states",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+  },
+  {
+   "tag": "Important",
+   "title": "ZeroTier breached through a suspected zero-day: users told to recreate their networks",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
   },
   {
    "tag": "Important",
-   "title": "Zoho confirms customer data theft after two staff accounts were tricked: beware of bank-change requests",
+   "title": "HaloPSA service-desk flaw exploited, and an AI agent was probing it weeks before disclosure",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
   },
   {
    "tag": "Important",
-   "title": "Apache Software Foundation internal systems breached through a public Syncope demo",
-   "source": "Apache Software Foundation",
-   "url": "https://infra.apache.org/blog/security-notice-2026.html"
+   "title": "Oscar Health says three incidents exposed data on about 8.1 million people",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
   },
   {
    "tag": "Important",
-   "title": "Slovakia's Government Office confirms a cyberattack and takes some services offline",
-   "source": "The Record",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office"
-  },
-  {
-   "tag": "Gulf",
-   "title": "Abu Dhabi National Takaful reports a cyber incident that may have exposed customer ID documents",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396"
+   "title": "US agencies urge immediate move off three crypto systems after AI-lab mathematical discoveries",
+   "source": "NSA",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
   }
  ]
 }

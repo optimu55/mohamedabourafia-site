@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-31T08:20:00+03:00",
- "bottom_line": "المهاجمون يستغلون ثغرات قديمة وحسابات موظفين: حدّث GLPI و NetScaler و Nu HTML Checker اليوم، و تأكد من أي طلب تغيير حساب بنكي قبل الدفع.",
+ "updated": "2027-01-01T08:30:00+03:00",
+ "bottom_line": "حملات تستغل ثغرات الخوادم و أدوات الإدارة ما وقفت مع نهاية السنة: حدّث vCenter و PaperCut و HaloPSA اليوم، و لو تستخدم ZeroTier أنشئ شبكاتك من جديد.",
  "items": [
   {
    "tag": "حرج",
-   "title": "CISA تحذّر من استغلال ثغرة أداة فحص HTML اللي اخترقت W3C، و ثغرتين في GLPI و أجهزة CAREL",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+   "title": "CISA تحذّر: ثغرة في VMware vCenter و ثغرات في PaperCut تُستغل فعلياً، و المهلة 2 يناير",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
   },
   {
    "tag": "حرج",
-   "title": "مهاجم يمسح آلاف أجهزة Citrix NetScaler غير المحدّثة و يسرق 94 جلسة دخول في ثوانٍ",
+   "title": "ولاية وايومنغ الأمريكية تعلن طوارئ سيبرانية بعد سرقة بيانات، و حملة تضرب مواقع أكثر من 25 ولاية",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+  },
+  {
+   "tag": "مهم",
+   "title": "اختراق أنظمة ZeroTier عبر ثغرة يُشتبه أنها مجهولة: الشركة تطلب إعادة إنشاء الشبكات",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
   },
   {
    "tag": "مهم",
-   "title": "Zoho تؤكد سرقة بيانات عملاء بعد خداع موظفَين: انتبه لطلبات تغيير الحساب البنكي",
+   "title": "ثغرة HaloPSA لإدارة خدمات الدعم تُستغل، و وكيل ذكاء اصطناعي كان يجرّبها قبل كشفها بأسابيع",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
   },
   {
    "tag": "مهم",
-   "title": "اختراق أنظمة داخلية في مؤسسة Apache عبر نسخة تجريبية عامة من Syncope",
-   "source": "Apache Software Foundation",
-   "url": "https://infra.apache.org/blog/security-notice-2026.html"
+   "title": "شركة التأمين الصحي Oscar Health: ثلاث حوادث كشفت بيانات نحو 8.1 مليون شخص",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
   },
   {
    "tag": "مهم",
-   "title": "مكتب الحكومة في سلوفاكيا يؤكد هجوماً سيبرانياً و يوقف بعض الخدمات احتياطاً",
-   "source": "The Record",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office"
-  },
-  {
-   "tag": "الخليج",
-   "title": "أبوظبي الوطنية للتكافل تعلن حادثة سيبرانية قد تكون كشفت وثائق هوية لعملاء",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396"
+   "title": "جهات أمريكية تطلب ترك ثلاثة أنظمة تشفير فوراً بعد اكتشافات رياضية من مختبرات ذكاء اصطناعي",
+   "source": "NSA",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
   }
  ]
 }
