@@ -1,42 +1,36 @@
 {
- "updated": "2027-01-01T08:30:00+03:00",
- "bottom_line": "Attackers kept hitting servers and admin tools over New Year: patch vCenter, PaperCut and HaloPSA today, and if you use ZeroTier, recreate your networks.",
+ "updated": "2027-01-02T08:05:00+03:00",
+ "bottom_line": "Holiday intrusions surfaced in Lithuania, France and at Michelin. Expect scams that quote your real details, and finish the vCenter, PaperCut and HaloPSA patches today.",
  "items": [
   {
    "tag": "Critical",
-   "title": "CISA warns VMware vCenter and PaperCut flaws are being exploited; US agencies must patch by 2 January",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+   "title": "Lithuania: data on 2.9 million users of the national e-government gateway stolen on New Year's Eve",
+   "source": "Cybernews",
+   "url": "https://cybernews.com/security/lithuania-e-government-hack-security-meeting/"
   },
   {
    "tag": "Critical",
-   "title": "Wyoming declares a cyber emergency after data theft, as a campaign hits web apps in more than 25 US states",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+   "title": "France confirms a data compromise at its ID, passport and licence portal and shuts Interior Ministry sites",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
   },
   {
    "tag": "Important",
-   "title": "ZeroTier breached through a suspected zero-day: users told to recreate their networks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+   "title": "Michelin reports a cyber incident, isolates part of its IT systems and warns of service disruption",
+   "source": "Michelin",
+   "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/fr/michelin-information-relative-%C3%A0-un-incident-de-cybers%C3%A9curit%C3%A9.html"
   },
   {
    "tag": "Important",
-   "title": "HaloPSA service-desk flaw exploited, and an AI agent was probing it weeks before disclosure",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+   "title": "Virginia declares a cyber state of emergency after attacks on social services systems",
+   "source": "Governor of Virginia",
+   "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
   },
   {
    "tag": "Important",
-   "title": "Oscar Health says three incidents exposed data on about 8.1 million people",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
-  },
-  {
-   "tag": "Important",
-   "title": "US agencies urge immediate move off three crypto systems after AI-lab mathematical discoveries",
-   "source": "NSA",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+   "title": "CISA: HaloPSA service-desk flaw is being exploited; US agencies must patch by 3 January",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
   }
  ]
 }

@@ -1,6 +1,149 @@
 {
- "updated": "2027-01-01T08:30:00+03:00",
+ "updated": "2027-01-02T08:05:00+03:00",
  "briefs": [
+  {
+   "id": "2027-01-02-lithuania-egov-gateway",
+   "date": "2027-01-02",
+   "tag": "critical",
+   "ar": {
+    "title": "سرقة بيانات 2.9 مليون مستخدم لبوابة ليتوانيا الحكومية: انتبه للاتصالات المشبوهة",
+    "summary": "مهاجمون دخلوا من شبكة جهة حكومية صغيرة ووصلوا إلى بوابة الخدمات الحكومية الإلكترونية في ليتوانيا، وأخذوا بيانات هوية لنحو 2.9 مليون مستخدم خلال نصف ساعة تقريباً.",
+    "happened": [
+     "31 ديسمبر 2026: المهاجمون اخترقوا شبكة هيئة المسح الجيولوجي الليتوانية واستخدموا اتصالها للوصول إلى بوابة الخدمات الحكومية.",
+     "أُخذت الأسماء وتواريخ الميلاد والأرقام الشخصية وأسماء الشركات وأرقامها، ولمن أضافها: رقم الحساب البنكي والجوال والإيميل.",
+     "1 يناير 2027: وكالة الحلول الرقمية أكدت الحادثة وقالت إن البيانات وحدها لا تكفي للدخول للحسابات، ويشتبه المختصون باستخدام أدوات ذكاء اصطناعي آلية (غير مؤكد)."
+    ],
+    "affected": "مستخدمو بوابة الخدمات الحكومية في ليتوانيا من أفراد وشركات، ومنهم أجانب مقيمون حسب تقارير. الدرس يخص كل جهة تربط أنظمتها بأنظمة جهات شريكة أضعف حماية.",
+    "steps": [
+     "للأفراد: لا تثق بأي اتصال أو رسالة غير متوقعة حتى لو ذكرت اسمك ورقمك الشخصي الصحيح.",
+     "لا تضغط روابط مشبوهة، ولا تعطي كلمة المرور أو رمز التحقق لأي أحد، ولا توافق على عملية ما بدأتها.",
+     "إذا شكّيت، كلّم البنك أو الجهة من رقمها الرسمي، وبلّغ الشرطة عن أي احتيال.",
+     "للشركات: راجع الاتصالات بين أنظمتك وأنظمة الشركاء، وأعط كل اتصال أقل صلاحية ممكنة مع مراقبة الطلبات الكبيرة غير المعتادة.",
+     "شدّد التحقق من هوية المتصلين في خدمة العملاء، فمعرفة الرقم الشخصي لم تعد دليلاً كافياً."
+    ]
+   },
+   "en": {
+    "title": "Lithuania's e-government gateway breached: 2.9 million users' data taken, beware of scams",
+    "summary": "Attackers entered through a small state agency's network, reached Lithuania's national e-government gateway and took identity data on about 2.9 million users in roughly half an hour.",
+    "happened": [
+     "31 December 2026: attackers breached the Lithuanian Geological Survey's network and used its connection to reach the e-government gateway.",
+     "Names, birth dates, personal codes and company names and codes were taken, plus bank account numbers, phone numbers and emails where users had added them.",
+     "1 January 2027: the State Digital Solutions Agency confirmed the incident, said the data alone cannot log anyone in, and specialists suspect automated AI tools were used (unconfirmed)."
+    ],
+    "affected": "Individuals and companies using Lithuania's e-government gateway, reportedly including foreign residents. The lesson applies to any organisation whose systems trust connections from less-protected partner agencies.",
+    "steps": [
+     "For individuals: distrust unexpected calls, emails and texts, even if they quote your correct name and personal code.",
+     "Do not click suspicious links, never share passwords or one-time codes, and do not approve logins or payments you did not start.",
+     "If in doubt, call your bank or the agency on its official number, and report fraud to the police.",
+     "For companies: review system-to-system links with partners, give each the least access needed, and alert on unusually large requests.",
+     "Tighten caller verification in customer service: knowing a personal code is no longer proof of identity."
+    ]
+   },
+   "sources": [
+    {
+     "name": "State Digital Solutions Agency (VSSA)",
+     "url": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://cybernews.com/security/lithuania-e-government-hack-security-meeting/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-france-titres-breach",
+   "date": "2027-01-02",
+   "tag": "critical",
+   "ar": {
+    "title": "فرنسا: تسرّب بيانات من بوابة الهويات ورخص القيادة وإغلاق مواقع وزارة الداخلية",
+    "summary": "وزارة الداخلية الفرنسية أكدت تسرّب بيانات شخصية من خدمات France Titres الإلكترونية، وأغلقت مواقعها العامة للفحص. مهاجم يدّعي امتلاك ملايين السجلات، ولم يتأكد ذلك.",
+    "happened": [
+     "31 ديسمبر 2026: رُصد اختراق في نظام رخص القيادة، وأوقفت France Titres خدماتها الإلكترونية احتياطياً.",
+     "في نفس اليوم أكدت الوزارة تسرّب بيانات، وأغلقت مواقعها المفتوحة للجمهور، وأبلغت وكالة الأمن السيبراني والنيابة العامة.",
+     "حسب رواية المهاجمين: 120 مليون سجل من نظام الرخص و70 ألف صورة هوية وجواز، والرقم غير مؤكد. وهذه ثاني حادثة للجهة في 2026."
+    ],
+    "affected": "من يستخدم بوابة France Titres لاستخراج الهوية والجواز ورخصة القيادة وتسجيل المركبات، ومنهم مقيمون وزوار أجانب. الدرس يخص كل جهة تحفظ صور وثائق هوية.",
+    "steps": [
+     "للأفراد: توقّع رسائل ومكالمات تطلب «تسوية» رخصتك أو ملفك وتذكر بياناتك الحقيقية، و لا تتجاوب معها.",
+     "لا تدفع ولا تدخل بيانات بطاقتك من رابط في رسالة، واكتب عنوان الموقع بنفسك وتأكد أنه ينتهي بـ .gouv.fr.",
+     "إذا دفعت أو أعطيت بيانات عبر رابط مشبوه، كلّم بنكك فوراً.",
+     "للشركات في فرنسا: نبّه الموظفين والعملاء من الاحتيال باسم الجهات الحكومية، وشدّد التحقق قبل قبول صور الهويات كإثبات."
+    ]
+   },
+   "en": {
+    "title": "France confirms a data leak at its ID and licence portal and shuts Interior Ministry sites",
+    "summary": "France's Interior Ministry confirmed personal data was compromised at the France Titres online services and closed its public websites for checks. An attacker claims millions of records, which is unverified.",
+    "happened": [
+     "31 December 2026: an intrusion was detected in the driving-licence system, and France Titres suspended its online services as a precaution.",
+     "The same day the ministry confirmed a data compromise, closed its public-facing sites and notified the national cyber agency and the prosecutor.",
+     "According to the attackers, 120 million licence records and 70,000 ID and passport scans were taken; this is unverified. It is the agency's second incident of 2026."
+    ],
+    "affected": "People who use France Titres for ID cards, passports, driving licences and vehicle registration, including foreign residents and visitors. The lesson applies to any organisation that stores scans of identity documents.",
+    "steps": [
+     "For individuals: expect texts, emails or calls asking you to 'regularise' your licence or file using your real details, and do not respond.",
+     "Never pay or enter card details through a link in a message; type the address yourself and check it ends in .gouv.fr.",
+     "If you paid or shared details through a suspicious link, call your bank straight away.",
+     "For companies in France: warn staff and customers about government-themed scams, and add checks before accepting ID scans as proof."
+    ]
+   },
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+    },
+    {
+     "name": "Le Tribunal du Net",
+     "url": "https://www.letribunaldunet.fr/actualites/france-titres-ants-suspendu-cyberattaque.html"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-michelin-incident",
+   "date": "2027-01-02",
+   "tag": "important",
+   "ar": {
+    "title": "ميشلان تعلن حادثة سيبرانية وتعزل أنظمة: تحقّق من أي طلب تغيير بيانات دفع",
+    "summary": "شركة ميشلان أعلنت حادثة سيبرانية أثرت على جزء من أنظمتها، وعزلت الأنظمة المتأثرة مع احتمال تعطّل بعض الخدمات. لم تذكر نوع الهجوم ولا هل تأثرت البيانات.",
+    "happened": [
+     "27 ديسمبر 2026 مساءً: رُصدت الحادثة حسب تقارير، وبدأ التعامل معها في 28 ديسمبر.",
+     "1 يناير 2027: ميشلان أعلنت رسمياً أنها عزلت الأنظمة المتأثرة وأن الإجراءات قد تعطّل بعض التطبيقات والخدمات.",
+     "الشركة تعمل على عودة تدريجية للخدمات بدون موعد محدد، ولم تعلن عن تسرّب بيانات أو فدية."
+    ],
+    "affected": "عملاء وموردو وشركاء ميشلان حول العالم، خصوصاً من يعتمد على أنظمة الطلب والتوريد. الدرس يخص كل المصانع وسلاسل الإمداد الكبيرة.",
+    "steps": [
+     "للموردين والعملاء: أي طلب لتغيير رقم حساب بنكي أو طريقة دفع باسم ميشلان، تحقّق منه بمكالمة على رقم معروف لديك.",
+     "انتبه لرسائل تصيّد تستغل الخبر، مثل «تحديث بيانات الطلب» أو فواتير مستعجلة.",
+     "خطّط لتأخير محتمل في الطلبات والتسليم وتواصل مع مسؤول حسابك عبر القنوات المعتادة.",
+     "للشركات: راجع سجلات الدخول لفترة الإجازات من 24 ديسمبر، وتأكد أن عندك خطة عزل وتشغيل بديل مجرّبة."
+    ]
+   },
+   "en": {
+    "title": "Michelin reports a cyber incident and isolates systems: verify any payment-detail change",
+    "summary": "Michelin disclosed a cyber incident affecting part of its IT systems and isolated them, warning some services may be disrupted. It has not said what kind of attack it was or whether data was affected.",
+    "happened": [
+     "Late 27 December 2026: the incident was reportedly detected, with the response starting on 28 December.",
+     "1 January 2027: Michelin said it had isolated affected systems and that its protective measures may disrupt some applications and services.",
+     "The company is working on a gradual recovery with no date given, and has not reported data theft or ransomware."
+    ],
+    "affected": "Michelin customers, suppliers and partners worldwide, especially those relying on its ordering and supply systems. The lesson applies to all manufacturers and large supply chains.",
+    "steps": [
+     "For suppliers and customers: verify any request to change bank details or payment method in Michelin's name by calling a number you already know.",
+     "Watch for phishing that uses the news, such as 'order data update' emails or urgent invoices.",
+     "Plan for possible order and delivery delays and keep in touch with your account contact through usual channels.",
+     "For companies: review sign-in logs for the holiday period from 24 December, and make sure your isolation and fallback plan has been tested."
+    ]
+   },
+   "sources": [
+    {
+     "name": "Michelin statement",
+     "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/fr/michelin-information-relative-%C3%A0-un-incident-de-cybers%C3%A9curit%C3%A9.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/les-systemes-informatiques-de-michelin-victimes-dune-cyberattaque-8db3988c-0604-11f2-8d15-f9bf5d599aa3"
+    }
+   ]
+  },
   {
    "id": "2027-01-01-zerotier-breach",
    "date": "2027-01-01",
